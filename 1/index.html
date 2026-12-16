@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>守口市・城東区の空手道場｜正道会館 大阪東道場</title>
+<meta name="description" content="守口市・大阪市城東区の空手道場、正道会館 大阪東道場。子どもから大人まで、毎週土曜に稽古しています。体験は1回1,000円。">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="../img/hall.webp" imagesrcset="../img/hall-sm.webp 900w, ../img/hall-md.webp 1440w, ../img/hall.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@400;500&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sumi:#16130f;--sumi2:#221e18;--sumi3:#3a342b;
+  --kinari:#f3ede1;--washi:#ece4d4;--line:#c9bca3;
+  --kin:#a8874f;--kin2:#c9ab72;--shu:#9b2b1d;
+  --min:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --go:"Zen Kaku Gothic Antique","Hiragino Sans","Yu Gothic",sans-serif;
+  --slow:cubic-bezier(.22,.61,.24,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--go);font-weight:400;color:var(--sumi);background:var(--kinari);line-height:1.9;letter-spacing:.06em;line-break:strict;overflow-wrap:anywhere;font-size:16px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,p,dl,dd,ol,ul,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+.min{font-family:var(--min)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--kin);outline-offset:4px}
+
+/* 和紙の地 */
+.washi{background:var(--washi) url(../img/washi.webp) center/cover no-repeat;position:relative;isolation:isolate}
+.washi::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(243,237,225,.55),rgba(236,228,212,.2));z-index:-1}
+
+/* 見本の印 */
+.draft-flag{position:fixed;left:12px;bottom:12px;z-index:200;background:var(--sumi);color:var(--kinari);font-size:12px;padding:5px 12px;letter-spacing:.08em;text-decoration:none;opacity:.88;border:1px solid var(--kin)}
+.draft-flag:hover{opacity:1}
+
+/* ヘッダー */
+.hd{position:fixed;inset:0 0 auto;z-index:100;color:var(--kinari);transition:background .6s var(--slow),color .6s,box-shadow .6s}
+.hd .wrap{display:flex;align-items:center;gap:28px;height:84px;width:min(1320px,100% - 48px)}
+.hd.is-solid{background:rgba(22,19,15,.92);backdrop-filter:blur(6px);box-shadow:0 1px 0 rgba(168,135,79,.35)}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.seal{width:44px;height:44px;flex:none;display:grid;place-items:center;background:var(--shu);color:#f6e9dc;font-family:var(--min);font-weight:900;font-size:22px;border-radius:4px;box-shadow:inset 0 0 0 2px rgba(255,240,225,.35);transform:rotate(-4deg)}
+.logo b{display:block;font-family:var(--min);font-weight:900;font-size:19px;letter-spacing:.14em;line-height:1.3}
+.logo small{display:block;font-size:11px;letter-spacing:.3em;opacity:.75}
+.gnav{margin-left:auto;display:flex;gap:30px;font-size:14px;letter-spacing:.16em}
+.gnav a{text-decoration:none;position:relative;padding:6px 0}
+.gnav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--kin2);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--slow)}
+.gnav a:hover::after{transform:scaleX(1);transform-origin:left}
+.hd-cta{font-family:var(--min);font-weight:700;text-decoration:none;font-size:14px;letter-spacing:.2em;padding:12px 22px;border:1px solid var(--kin2);color:var(--kin2);transition:background .4s,color .4s}
+.hd-cta:hover{background:var(--kin2);color:var(--sumi)}
+.menu-btn{display:none}
+
+/* ボタン */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;font-family:var(--min);font-weight:700;text-decoration:none;letter-spacing:.2em;padding:18px 34px;border:1px solid currentColor;position:relative;overflow:hidden;isolation:isolate;transition:color .5s var(--slow);font-size:15px;cursor:pointer;background:none}
+.btn::before{content:"";position:absolute;inset:0;background:var(--kin);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--slow);z-index:-1}
+.btn:hover::before{transform:scaleX(1)}
+.btn:hover{color:var(--sumi)}
+.btn .arw{width:28px;height:1px;background:currentColor;position:relative}
+.btn .arw::after{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.btn-fill{background:var(--sumi);color:var(--kinari);border-color:var(--sumi)}
+.btn-gold{color:var(--kin2);border-color:var(--kin2)}
+
+/* ===== FV ===== */
+.fv{position:relative;height:100svh;min-height:640px;max-height:1000px;overflow:hidden;background:var(--sumi);color:var(--kinari)}
+.fv-bg{position:absolute;inset:-4%;}
+.fv-bg img{width:100%;height:100%;object-fit:cover;animation:kenburns 34s ease-in-out infinite alternate;transform-origin:30% 60%}
+@keyframes kenburns{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.16) translate(-2%,-1.5%)}}
+.fv::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(14,12,9,.92) 0%,rgba(14,12,9,.55) 42%,rgba(14,12,9,.35) 70%,rgba(14,12,9,.7) 100%),
+  linear-gradient(0deg,rgba(14,12,9,.85),transparent 45%)}
+.mist{position:absolute;z-index:2;width:70vmax;height:70vmax;border-radius:50%;pointer-events:none;opacity:.5;mix-blend-mode:screen}
+.mist.m1{left:-20vmax;top:10%;background:radial-gradient(closest-side,rgba(230,220,200,.22),transparent);animation:drift1 38s ease-in-out infinite alternate}
+.mist.m2{right:-25vmax;bottom:-30vmax;background:radial-gradient(closest-side,rgba(201,171,114,.2),transparent);animation:drift2 46s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(28vw,-6vh) scale(1.2)}}
+@keyframes drift2{to{transform:translate(-22vw,-10vh) scale(.9)}}
+.fv-in{position:relative;z-index:3;height:100%;padding:110px 0 120px;width:min(1320px,100% - 48px);margin-inline:auto;display:grid;grid-template-columns:1fr auto;align-items:center}
+.fv-art{position:relative;width:min(52vh,520px);aspect-ratio:1;justify-self:center;margin-left:8vw}
+.enso{position:absolute;inset:0;width:100%;height:100%;overflow:visible;opacity:.88}
+.enso-spin{transform-origin:50% 50%;transform-box:view-box;animation:spin 90s linear infinite}
+.enso path{fill:none;stroke:var(--kinari);stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.enso .p1{stroke-width:30;opacity:.82}
+.enso .p2{stroke-width:9;opacity:.55}
+.enso .p3{stroke-width:3;opacity:.35}
+.js .fv.is-go .enso path{animation:draw 3.2s var(--slow) .4s forwards}
+.js .fv.is-go .enso .p2{animation-delay:1.2s}
+.no-js .enso path,.is-shot .enso path{stroke-dashoffset:0}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fv-sil{position:absolute;left:27%;top:24%;width:48%;fill:var(--kinari);opacity:0;filter:drop-shadow(0 0 22px rgba(0,0,0,.5))}
+.js .fv.is-go .fv-sil{animation:silin 2.4s var(--slow) 1.6s forwards}
+.no-js .fv-sil,.is-shot .fv-sil{opacity:.62}
+.fv-sil g{transform-origin:50% 100%;animation:breathe 6s ease-in-out infinite}
+@keyframes silin{from{opacity:0;transform:translateY(14px)}to{opacity:.62;transform:none}}
+@keyframes breathe{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.018) rotate(-.8deg)}}
+.fv-copy{display:flex;flex-direction:row-reverse;gap:34px;align-items:flex-start;padding-right:3vw}
+.fv h1{writing-mode:vertical-rl;font-family:var(--min);font-weight:900;font-size:clamp(44px,6vh,70px);line-height:1.6;letter-spacing:.22em;white-space:nowrap}
+.fv h1 .ln{display:block}
+.fv h1 .ln:nth-child(2){padding-top:2.4em}
+.fv-sub{writing-mode:vertical-rl;font-family:var(--min);font-size:15px;letter-spacing:.42em;color:var(--kin2);border-right:1px solid rgba(201,171,114,.5);padding-right:14px;white-space:nowrap;margin-top:3em}
+/* 1文字ずつ墨がにじむように */
+.js .js-split .ch{display:inline-block;opacity:0;filter:blur(14px);transform:translateY(-.25em) scale(1.08)}
+.js .js-split.is-in .ch{animation:ink 1.6s var(--slow) forwards;animation-delay:calc(var(--i)*.13s + .2s)}
+.is-shot .js-split .ch{opacity:1!important;filter:none!important;transform:none!important;animation:none!important}
+@keyframes ink{60%{filter:blur(2px)}to{opacity:1;filter:blur(0);transform:none}}
+.fv-foot{position:absolute;z-index:4;left:0;right:0;bottom:64px;width:min(1320px,100% - 48px);margin-inline:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.fv-trial{display:flex;align-items:center;gap:22px;opacity:0;transform:translateY(12px);transition:opacity 1.4s var(--slow) 2.6s,transform 1.4s var(--slow) 2.6s}
+.fv.is-go .fv-trial,.no-js .fv-trial,.is-shot .fv-trial{opacity:1;transform:none}
+.fv-trial p{font-size:14px;letter-spacing:.14em;line-height:1.7}
+.fv-trial p b{font-family:var(--min);font-size:30px;color:var(--kin2);letter-spacing:.06em;margin:0 .1em}
+.scroll-ind{writing-mode:vertical-rl;font-size:11px;letter-spacing:.5em;display:flex;align-items:center;gap:12px;opacity:.75}
+.scroll-ind i{display:block;width:1px;height:70px;background:rgba(243,237,225,.25);position:relative;overflow:hidden}
+.scroll-ind i::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--kin2);animation:drip 2.6s ease-in-out infinite}
+@keyframes drip{to{top:110%}}
+/* 舞い落ちる墨の点・花びら */
+.fall{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+.fall i{position:absolute;top:-6%;width:var(--s,8px);height:var(--s,8px);border-radius:60% 40% 55% 45%;background:var(--c,rgba(201,171,114,.55));animation:fall var(--d,18s) linear infinite;animation-delay:var(--dl,0s);left:var(--x,50%)}
+@keyframes fall{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(4vw,55vh) rotate(160deg)}100%{transform:translate(-2vw,112vh) rotate(320deg)}}
+
+/* 見出し（縦の小見出し＋大きな文字） */
+.sec{position:relative;padding:150px 0}
+.sec-hd{display:flex;align-items:flex-start;gap:26px;margin-bottom:70px}
+.sec-no{writing-mode:vertical-rl;font-family:var(--min);font-size:14px;letter-spacing:.5em;color:var(--kin);border-left:1px solid var(--kin);padding-left:12px;white-space:nowrap}
+.sec-ttl{font-family:var(--min);font-weight:900;font-size:clamp(30px,3.6vw,46px);letter-spacing:.16em;line-height:1.5}
+.sec-ttl small{display:block;font-family:var(--go);font-weight:500;font-size:14px;letter-spacing:.3em;color:var(--sumi3);margin-top:12px}
+.dark .sec-ttl small{color:rgba(243,237,225,.65)}
+.lead{font-size:17px;line-height:2.2;max-width:34em}
+
+/* スクロールで出る */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity 1.4s var(--slow),transform 1.4s var(--slow)}
+.js .reveal.is-in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.15s}.js .reveal.d2{transition-delay:.3s}.js .reveal.d3{transition-delay:.45s}
+.js .brush{clip-path:inset(0 0 100% 0);transition:clip-path 1.8s var(--slow)}
+.js .brush.is-in{clip-path:inset(0 0 0 0)}
+.is-shot .reveal,.is-shot .brush{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}
+
+/* 墨のにじみ（背景） */
+.blot{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(22,19,15,.13),rgba(22,19,15,.05) 60%,transparent);animation:blot 30s ease-in-out infinite alternate}
+@keyframes blot{0%{transform:translate(0,0) scale(1) rotate(0)}100%{transform:translate(6vw,4vh) scale(1.25) rotate(25deg)}}
+
+/* ===== 道場の心 ===== */
+.kokoro .lead-wrap{display:grid;grid-template-columns:auto 1fr;gap:60px;align-items:start;margin-bottom:90px}
+.kokoro .lead-wrap .big-lead{writing-mode:vertical-rl;font-family:var(--min);font-weight:900;font-size:clamp(30px,3.4vw,44px);letter-spacing:.22em;line-height:1.7;height:9.5em;white-space:nowrap}
+.kokoro .big-lead em{font-style:normal;color:var(--shu)}
+.kokoro .lead-wrap p{max-width:30em;font-size:17px;line-height:2.3;padding-top:12px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.three li{padding:56px 34px 48px;display:flex;gap:26px;align-items:flex-start;position:relative}
+.three li+li{border-left:1px solid var(--line)}
+.three .kanji{font-family:var(--min);font-weight:900;font-size:clamp(84px,9vw,128px);line-height:1;color:var(--sumi);position:relative}
+.three .kanji::after{content:"";position:absolute;left:50%;top:50%;width:1.25em;height:1.25em;border:1px solid rgba(168,135,79,.55);border-radius:50%;transform:translate(-50%,-50%);animation:ring 7s ease-in-out infinite}
+.three li:nth-child(2) .kanji::after{animation-delay:-2.3s}
+.three li:nth-child(3) .kanji::after{animation-delay:-4.6s}
+@keyframes ring{0%,100%{transform:translate(-50%,-50%) scale(.92);opacity:.25}50%{transform:translate(-50%,-50%) scale(1.06);opacity:.9}}
+.three .txt{writing-mode:vertical-rl;font-size:15px;line-height:2.1;letter-spacing:.12em;height:15em}
+.three .txt b{font-family:var(--min);font-weight:700;font-size:17px;display:block;margin-left:.6em;color:var(--kin)}
+
+/* ===== 三つの部（掛け軸） ===== */
+.dark{background:var(--sumi);color:var(--kinari)}
+.bu{overflow:hidden}
+.bu .bg-kanji{position:absolute;right:-2vw;top:60px;writing-mode:vertical-rl;font-family:var(--min);font-weight:900;font-size:22vw;line-height:1;color:rgba(243,237,225,.035);pointer-events:none;animation:floaty 16s ease-in-out infinite alternate;white-space:nowrap}
+@keyframes floaty{to{transform:translateY(-6vh)}}
+.scrolls{display:grid;grid-template-columns:repeat(3,1fr);gap:46px}
+.jiku{position:relative;padding:34px 24px 40px;background:#efe6d3 url(../img/washi.webp) center/500px;color:var(--sumi);box-shadow:0 30px 60px -30px rgba(0,0,0,.8);transform-origin:50% -30px;animation:sway 9s ease-in-out infinite}
+.jiku:nth-child(2){animation-delay:-3s;margin-top:70px}
+.jiku:nth-child(3){animation-delay:-6s;margin-top:20px}
+@keyframes sway{0%,100%{transform:rotate(.7deg)}50%{transform:rotate(-.7deg)}}
+.jiku::before,.jiku::after{content:"";position:absolute;left:-14px;right:-14px;height:14px;border-radius:7px;background:linear-gradient(180deg,#5b4630,#2a1f14 60%,#5b4630)}
+.jiku::before{top:-7px}.jiku::after{bottom:-7px}
+.jiku .himo{position:absolute;left:50%;top:-46px;width:70px;height:40px;transform:translateX(-50%);border:1px solid var(--kin);border-bottom:0;border-radius:40px 40px 0 0}
+.jiku figure{border:1px solid #b7a88a;padding:8px;background:#f8f3ea}
+.jiku img{aspect-ratio:3/4;object-fit:cover;width:100%;filter:sepia(.18) saturate(.85) contrast(1.02)}
+.jiku .tag{font-size:12px;letter-spacing:.3em;color:var(--shu);margin:22px 0 4px}
+.jiku h3{font-family:var(--min);font-weight:900;font-size:24px;letter-spacing:.1em;white-space:nowrap}
+.jiku h3.sm{font-size:clamp(17px,1.6vw,21px);letter-spacing:.04em}
+.jiku p{font-size:14.5px;line-height:2;margin-top:10px}
+.jiku dl{margin-top:16px;border-top:1px solid #cdbf9f;padding-top:12px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:14px}
+.jiku dt{color:var(--sumi3)}
+.jiku dd b{font-family:var(--min);font-size:22px;letter-spacing:.04em}
+.bu-foot{margin-top:70px;display:flex;flex-wrap:wrap;gap:12px 40px;font-size:14px;color:rgba(243,237,225,.75);border-top:1px solid rgba(201,171,114,.3);padding-top:26px}
+.bu-foot b{color:var(--kin2);font-family:var(--min);font-size:18px}
+
+/* ===== 館長 ===== */
+.kancho .grid{display:grid;grid-template-columns:340px 1fr;gap:110px;align-items:center}
+.kancho .ph{position:relative}
+.kancho .ph::before{content:"";position:absolute;inset:-34px -30px -30px -34px;border-radius:50%;border:2px solid rgba(22,19,15,.75);border-right-color:transparent;transform:rotate(-30deg);animation:spin 60s linear infinite}
+.kancho .ph img{position:relative;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 30%;filter:grayscale(1) contrast(1.05);mix-blend-mode:multiply}
+.kancho .ph figcaption{position:absolute;right:-22px;bottom:30px;writing-mode:vertical-rl;background:var(--sumi);color:var(--kinari);font-family:var(--min);font-weight:700;letter-spacing:.3em;padding:18px 10px;font-size:15px}
+.kancho .name{font-family:var(--min);font-weight:900;font-size:40px;letter-spacing:.24em;margin:10px 0 6px}
+.kancho .rank{font-size:14px;letter-spacing:.3em;color:var(--kin)}
+.nenpyo{margin-top:40px;position:relative;padding-left:34px}
+.nenpyo::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--sumi);transform-origin:top;transform:scaleY(0);transition:transform 2.4s var(--slow)}
+.nenpyo.is-in::before,.no-js .nenpyo::before,.is-shot .nenpyo::before{transform:scaleY(1)}
+.nenpyo li{position:relative;display:grid;grid-template-columns:5.5em 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed #cfc2a6}
+.nenpyo li::before{content:"";position:absolute;left:-33px;top:20px;width:11px;height:11px;border-radius:50%;background:var(--kinari);border:1px solid var(--sumi)}
+.nenpyo li:last-child::before{background:var(--shu);border-color:var(--shu)}
+.nenpyo time{font-family:var(--min);font-weight:700;font-size:18px;letter-spacing:.06em}
+
+/* 写真の帯 */
+.band{position:relative;height:min(48vh,440px);overflow:hidden;background:var(--sumi)}
+.band img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;object-position:50% 30%;opacity:.78;will-change:transform}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,12,9,.75),transparent 55%)}
+.band p{position:absolute;z-index:2;left:50%;bottom:48px;transform:translateX(-50%);color:var(--kinari);font-family:var(--min);font-weight:700;font-size:clamp(20px,2.4vw,30px);letter-spacing:.3em;white-space:nowrap;text-align:center}
+.band p small{display:block;font-family:var(--go);font-weight:400;font-size:13px;letter-spacing:.3em;opacity:.8;margin-top:6px}
+
+/* ===== 稽古日と場所 ===== */
+.basho .rooms{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.room{border:1px solid var(--sumi);padding:10px;background:rgba(243,237,225,.6);display:flex}
+.room-in{flex:1;border:1px solid var(--line);padding:30px 32px 34px}
+.room figure{margin:-1px -1px 26px;overflow:hidden}
+.room img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform 2s var(--slow)}
+.room:hover img{transform:scale(1.04)}
+.room h3{font-family:var(--min);font-weight:900;font-size:28px;letter-spacing:.2em;display:flex;align-items:baseline;gap:16px}
+.room h3 span{font-family:var(--go);font-weight:500;font-size:14px;letter-spacing:.2em;color:var(--shu)}
+.room .time{font-family:var(--min);font-weight:700;font-size:22px;letter-spacing:.08em;margin:10px 0 16px}
+.room table{width:100%;border-collapse:collapse;font-size:14.5px}
+.room th,.room td{text-align:left;vertical-align:top;padding:12px 0;border-top:3px double var(--line)}
+.room th{width:8.5em;white-space:nowrap;font-weight:500;color:var(--sumi3);letter-spacing:.16em}
+.ex{margin-top:50px;display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center;border-top:3px double var(--sumi);border-bottom:3px double var(--sumi);padding:30px 10px}
+.ex h3{font-family:var(--min);font-weight:900;font-size:22px;letter-spacing:.16em}
+.ex p{font-size:14.5px}
+.ex .fee{font-family:var(--min);font-size:16px;white-space:nowrap}
+.ex .fee b{font-size:28px}
+.basho .note{margin-top:22px;font-size:13.5px;color:var(--sumi3)}
+
+/* ===== 体験の流れ（巻物） ===== */
+.makimono-wrap{position:relative;padding:0 26px}
+.makimono{position:relative;background:#f5efe2 url(../img/washi.webp) center/600px;box-shadow:0 40px 70px -40px rgba(0,0,0,.9)}
+.js .makimono{clip-path:inset(0 50% 0 50%);transition:clip-path 2.6s var(--slow)}
+.js .makimono.is-in,.is-shot .makimono{clip-path:inset(0 0 0 0)}
+.makimono-wrap::before,.makimono-wrap::after{content:"";position:absolute;top:-14px;bottom:-14px;width:26px;border-radius:13px;background:linear-gradient(90deg,#3a2a1a,#7a5c3a 45%,#2a1f14);z-index:2;transition:transform 2.6s var(--slow)}
+.makimono-wrap::before{left:0}.makimono-wrap::after{right:0}
+.js .makimono-wrap:not(.is-in)::before{transform:translateX(calc(min(1160px,100vw - 48px)/2 - 26px))}
+.js .makimono-wrap:not(.is-in)::after{transform:translateX(calc((min(1160px,100vw - 48px)/2 - 26px)*-1))}
+.is-shot .makimono-wrap::before,.is-shot .makimono-wrap::after{transform:none!important}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);direction:rtl;color:var(--sumi)}
+.steps li{direction:ltr;padding:56px 30px 50px;display:flex;flex-direction:row-reverse;gap:22px;justify-content:center;border-left:1px solid #d4c7ab}
+.steps li:last-child{border-left:0}
+.steps .no{writing-mode:vertical-rl;font-family:var(--min);font-weight:900;font-size:16px;letter-spacing:.3em;color:var(--shu);white-space:nowrap}
+.steps h3{writing-mode:vertical-rl;font-family:var(--min);font-weight:900;font-size:28px;letter-spacing:.2em;white-space:nowrap}
+.steps p{writing-mode:vertical-rl;font-size:14.5px;line-height:2.1;letter-spacing:.1em;height:17em}
+.flow-cta{margin-top:70px;display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;color:var(--kinari)}
+.flow-cta p{font-family:var(--min);font-size:18px;letter-spacing:.16em}
+.flow-cta p b{font-size:40px;color:var(--kin2);margin:0 .1em}
+
+/* ===== 稽古日誌 ===== */
+.nisshi .list{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.nisshi .list a{display:grid;grid-template-columns:auto 1fr;gap:20px;text-decoration:none}
+.nisshi .date{writing-mode:vertical-rl;font-family:var(--min);font-weight:700;font-size:15px;letter-spacing:.24em;border-left:1px solid var(--sumi);padding-left:10px;white-space:nowrap}
+.nisshi figure{overflow:hidden}
+.nisshi img{aspect-ratio:4/5;object-fit:cover;width:100%;filter:sepia(.15);transition:transform 1.6s var(--slow)}
+.nisshi .list a:hover img{transform:scale(1.05)}
+.nisshi .cat{display:inline-block;font-size:12px;letter-spacing:.24em;color:var(--shu);border:1px solid var(--shu);padding:1px 10px;margin:16px 0 8px}
+.nisshi h3{font-family:var(--min);font-weight:700;font-size:18px;line-height:1.7;letter-spacing:.08em}
+.more{margin-top:60px;text-align:center}
+
+/* ===== 問答 ===== */
+.faq .qa{max-width:880px;margin-inline:auto;border-top:1px solid var(--sumi)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:26px 6px;font-family:var(--min);font-weight:700;font-size:18px;letter-spacing:.08em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .q,.faq .a .k{font-family:var(--min);font-weight:900;font-size:22px;color:var(--kin)}
+.faq summary::after{content:"";width:14px;height:14px;border-right:1px solid;border-bottom:1px solid;transform:rotate(45deg) translateY(-4px);transition:transform .5s var(--slow)}
+.faq details[open] summary::after{transform:rotate(225deg)}
+.faq .a{display:grid;grid-template-columns:auto 1fr;gap:22px;padding:0 6px 28px;font-size:15.5px;line-height:2}
+.faq .a .k{color:var(--shu)}
+
+/* ===== フォーム ===== */
+.contact .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.contact .side .big{writing-mode:vertical-rl;font-family:var(--min);font-weight:900;font-size:clamp(30px,3.2vw,42px);letter-spacing:.24em;line-height:1.7;height:9em;white-space:nowrap}
+.contact .side p{margin-top:30px;font-size:15px}
+.contact .tel{margin-top:24px;font-family:var(--min);font-weight:700;font-size:26px;letter-spacing:.1em}
+.contact .tel small{display:block;font-family:var(--go);font-size:12px;letter-spacing:.2em;color:var(--sumi3)}
+.contact .sil-wrap{width:200px;margin-top:40px;fill:var(--sumi);opacity:.85}
+.contact .sil-wrap g{transform-origin:50% 100%;animation:hop 5.5s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(0) rotate(0)}45%{transform:translateY(-14px) rotate(-3deg)}55%{transform:translateY(-14px) rotate(-3deg)}}
+.form{background:rgba(250,246,238,.85);border:1px solid var(--sumi);padding:10px}
+.form-in{border:1px solid var(--line);padding:42px 44px}
+.f-row{display:grid;grid-template-columns:11.5em 1fr;gap:16px;padding:16px 0;border-bottom:1px dashed #d6caae;align-items:start}
+.f-row:last-of-type{border-bottom:0}
+.f-row > label,.f-row .lbl{font-weight:500;font-size:14.5px;letter-spacing:.1em;padding-top:10px}
+.req,.opt{display:inline-block;font-size:11px;letter-spacing:.12em;padding:0 7px;margin-left:8px;vertical-align:2px;line-height:1.8}
+.req{background:var(--shu);color:#fff}.opt{border:1px solid #9b917f;color:#6e6556}
+.f-row input[type=text],.f-row input[type=tel],.f-row input[type=email],.f-row input[type=date],.f-row select,.f-row textarea{width:100%;font:inherit;font-size:16px;padding:11px 14px;border:1px solid #b3a585;background:#fffdf8;color:var(--sumi);border-radius:0;letter-spacing:.04em}
+.f-row textarea{min-height:120px;resize:vertical}
+.f-row input:focus,.f-row select:focus,.f-row textarea:focus{outline:2px solid var(--kin);outline-offset:1px}
+.choices{display:flex;flex-wrap:wrap;gap:8px 22px;padding-top:8px}
+.choices label{display:inline-flex;align-items:center;gap:8px;font-size:15px;cursor:pointer}
+.choices input{accent-color:var(--shu);width:17px;height:17px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.consent{margin:24px 0 8px;font-size:14px;display:flex;gap:10px;align-items:center;justify-content:center}
+.consent input{accent-color:var(--shu);width:17px;height:17px}
+.ts{margin:18px auto 0;width:300px;max-width:100%;min-height:65px;display:grid;place-items:center;position:relative}
+.ts .cf-turnstile{max-width:100%}
+.ts-ph{position:absolute;inset:0;border:1px dashed #b3a585;display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:#6e6556;background:#fbf8f1}
+.ts-ph::before{content:"";width:22px;height:22px;border:1px solid #9b917f;background:#fff}
+.ts.is-ready .ts-ph{display:none}
+.ts-note{text-align:center;font-size:12px;color:#7a705f;margin-top:8px}
+.f-submit{text-align:center;margin-top:26px}
+.f-submit .btn{min-width:300px}
+.f-msg{margin-top:18px;text-align:center;font-size:14.5px;color:var(--shu);min-height:1.5em}
+
+/* ===== アクセス・フッター ===== */
+.ft{background:var(--sumi);color:var(--kinari);padding:110px 0 120px;position:relative;overflow:hidden}
+.ft-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:60px}
+.ft h3{font-family:var(--min);font-weight:900;font-size:20px;letter-spacing:.2em;margin-bottom:16px;color:var(--kin2)}
+.ft p,.ft li{font-size:14px;line-height:2}
+.ft .map{display:inline-block;margin-top:10px;font-size:13px;letter-spacing:.14em;border-bottom:1px solid var(--kin2);text-decoration:none;color:var(--kin2)}
+.ft nav{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:70px;padding-top:30px;border-top:1px solid rgba(201,171,114,.3);font-size:13px;letter-spacing:.14em}
+.ft nav a{text-decoration:none}
+.ft .copy{margin-top:30px;font-size:12px;opacity:.6;letter-spacing:.14em}
+.ft-sil{position:absolute;right:4%;bottom:-10px;width:300px;fill:rgba(243,237,225,.06)}
+.ft-sil g{transform-origin:50% 100%;animation:breathe 7s ease-in-out infinite}
+.ft-enso{position:absolute;right:-60px;top:-60px;width:360px;opacity:.12}
+
+/* スマホの下のボタン */
+.sp-bar{display:none}
+
+/* 止める */
+.is-paused,.is-paused *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .fall,.mist{display:none}
+  .js .js-split .ch{opacity:1;filter:none;transform:none}
+}
+
+/* ===== スマホ ===== */
+@media (max-width:1000px){
+  .gnav,.hd-cta{display:none}
+  .menu-btn{display:grid;place-items:center;margin-left:auto;width:48px;height:48px;background:none;border:1px solid rgba(243,237,225,.5);color:inherit;cursor:pointer}
+  .menu-btn span{display:block;width:20px;height:1px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
+  .hd.is-open .gnav{display:flex;position:fixed;inset:84px 0 auto;flex-direction:column;gap:0;background:rgba(22,19,15,.97);padding:10px 24px 30px}
+  .hd.is-open .gnav a{padding:16px 0;border-bottom:1px solid rgba(201,171,114,.25)}
+  .kancho .grid,.contact .grid{grid-template-columns:1fr;gap:70px}
+  .kancho .ph{max-width:380px;margin-inline:auto}
+  .scrolls{grid-template-columns:1fr;max-width:420px;margin-inline:auto;gap:80px}
+  .jiku:nth-child(n){margin-top:0}
+  .basho .rooms{grid-template-columns:1fr}
+  .nisshi .list{grid-template-columns:1fr;max-width:520px;margin-inline:auto}
+  .ft-grid{grid-template-columns:1fr;gap:40px}
+  .three{grid-template-columns:1fr}
+  .three li+li{border-left:0;border-top:1px solid var(--line)}
+  .three li{justify-content:center}
+}
+@media (max-width:700px){
+  body{font-size:15px}
+  .wrap{width:calc(100% - 36px)}
+  .hd .wrap{height:68px;width:calc(100% - 28px)}
+  .hd.is-open .gnav{inset:68px 0 auto}
+  .seal{width:38px;height:38px;font-size:19px}
+  .logo b{font-size:16px}
+  .sec{padding:100px 0}
+  .sec-hd{margin-bottom:46px}
+  .fv{min-height:620px}
+  .fv-in{grid-template-columns:1fr;align-items:start;padding-top:96px}
+  .fv-copy{justify-content:center;padding-right:0;gap:18px}
+  .fv h1{font-size:clamp(34px,10vw,46px)}
+  .fv-sub{font-size:12.5px;letter-spacing:.32em}
+  .fv-art{position:absolute;width:118vw;left:50%;top:50%;margin:0;transform:translate(-50%,-48%);opacity:.32;z-index:-1}
+  .fv-foot{bottom:118px;flex-direction:column;align-items:flex-start}
+  .fv-trial{flex-direction:column;align-items:flex-start;gap:12px}
+  .scroll-ind{display:none}
+  .kokoro .lead-wrap{grid-template-columns:1fr;gap:34px}
+  .kokoro .lead-wrap .big-lead{height:auto;writing-mode:horizontal-tb;white-space:normal;font-size:28px;letter-spacing:.14em}
+  .three .txt{height:auto;min-height:11em}
+  .makimono-wrap{padding:0 16px}
+  .makimono-wrap::before,.makimono-wrap::after{width:16px}
+  .js .makimono-wrap:not(.is-in)::before,.js .makimono-wrap:not(.is-in)::after{transform:none}
+  .js .makimono{clip-path:inset(0 0 100% 0)}
+  .steps{grid-template-columns:1fr 1fr;direction:ltr}
+  .steps li{padding:36px 10px;border-left:0;border-bottom:1px solid #d4c7ab}
+  .steps li:nth-child(odd){border-right:1px solid #d4c7ab}
+  .steps p{height:13em;font-size:13.5px}
+  .steps h3{font-size:22px}
+  .ex{grid-template-columns:1fr;gap:12px}
+  .room-in{padding:22px 18px 26px}
+  .form-in{padding:26px 18px}
+  .f-row{grid-template-columns:1fr;gap:6px}
+  .f-submit .btn{min-width:0;width:100%}
+  .contact .side .big{height:auto;writing-mode:horizontal-tb;white-space:normal;font-size:28px}
+  .contact .sil-wrap{width:140px}
+  .band p{font-size:18px;letter-spacing:.2em;white-space:normal;width:90%}
+  .ft{padding-bottom:150px}
+  .sp-bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:150;background:var(--sumi);border-top:1px solid var(--kin)}
+  .sp-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:62px;color:var(--kinari);text-decoration:none;font-size:11px;letter-spacing:.12em}
+  .sp-bar a b{font-family:var(--min);font-size:16px;letter-spacing:.16em}
+  .sp-bar a+a{border-left:1px solid rgba(201,171,114,.3)}
+  .sp-bar a:last-child{background:var(--shu)}
+  .draft-flag{bottom:74px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sil-kick" viewBox="0 0 997 1003"><path d="m155.5 3.2 14.5-3.2h18l17 3.2q17 3.3 27 8.3t12 6.3q2 1.2 3.5 4.2t2.5 3 3.2 9.5q2.3 9.5 3.8 27.5t3.8 31.2q2.2 13.3-2 21.6-4.3 8.2-7.3 16.7t-4.5 16.5-4.2 9.5q-2.8 1.5-2.8 2.5t-2.5 2.2q-2.5 1.3-3.5 1.8l-1 0.5-0.2 0.3-0.6 0.4-0.2 0.3-2 1-0.2 0.3-0.6 0.4-0.4 0.6-0.6 0.4-0.2 0.3 2 1 4 1 0.2 0.3 0.6 0.4 0.2 0.3 20 5q20 5 25.5 5.7 5.5 0.8 11.7-13.2 6.3-14 11-19.2 4.8-5.3 8.3-6.8t10.5-1 16.8 3.8q9.7 3.2 19 6.7 9.2 3.5 8 12.5-1.3 9-3.8 14t-8.8 9.8q-6.2 4.7-14 10.4-7.7 5.8-4.2 17.8t6.8 18q3.2 6 4.2 6t4 3.8q3 3.7 10 7.2t21.5 4.5 22 4.5 9.3 2.8q1.7-0.8 8.2-10.3t10-16.5 8-20.5 9.8-21.3q5.2-7.7 9.7-10.7t14-3 17.3 4.3q7.7 4.2 13.7 9.2t7.5 7-0.5 11-5.3 14.2q-3.2 5.3-5.7 6.6-2.5 1.2-2.5 2.2t-6.8 4.5q-6.7 3.5-10.7 7.5t-6.5 9-3 7l-0.5 2-0.3 4-0.2 4 1.5-0.2 1.5-0.3 0.2-0.3 0.6-0.4 0.4-0.6 0.6-0.4 0.2-0.3 6.5-3.3q6.5-3.2 6.5-4.2t11.8-8.5q11.7-7.5 16.4-10 4.8-2.5 4.8-3.5t16-10.2q16-9.3 31-14.8t34.5-9.5 63.5-10.5 61-11.5 27-11.5 17.8-15.2q7.7-8.8 9.4-12.3 1.8-3.5 2.8-3.5t9.5-15.8q8.5-15.7 17.5-15.7t23.5 3.5 36 12.5 26.5 10 14 0.5 17.8-3.8q8.7-3.2 21-12.4 12.2-9.3 12.7-10.6 0.5-1.2 1.7-1.7 1.3-0.5 1.6-1.5 0.2-1 1.2-1t5.2-9.5q4.3-9.5 7-17.5 2.8-8 4-8.5 1.3-0.5 1.6-1.5l0.2-1 1-0.2 1-0.3 0.2-0.3 0.6-0.4 0.4-0.6 0.6-0.4 0.2-0.3 2-1 0.2-0.3 0.3-0.2 1 3 1 2 2 9q2 9 2.3 9h0.2v13h-0.5l-0.5 2.5q-0.5 2.5-1 4.5l-0.5 2-0.5 3q-0.5 3-2.5 8t-8.5 17-13.2 24.2q-6.8 12.3-11 28.6-4.3 16.2-6.8 20.2t-7.8 7.5q-5.2 3.5-5.2 4.5t-4.5 2.8q-4.5 1.7-32.5 13.7t-55.5 24.3q-27.5 12.2-27.5 13.2t-13.5 7.2q-13.5 6.3-44 16.8t-50 20-54.5 29.5-53.5 28.5-39.5 19-22.5 12.2q-1.5 1.8-4.5 3.6-3 1.7-6.5 5.4-3.5 3.8-15.5 9.6-12 5.7-22 10.2l-10 4.5-4 2-0.2 0.3-0.3 0.2v2l0.3 0.2 0.4 0.6 0.6 0.4 0.4 0.6 0.6 0.4 0.2 0.3 1 0.5q1 0.5 5 3.2 4 2.8 4 3.8t1 1.2q1 0.3 8.2 5 7.3 4.8 7.3 9.3t-5.3 16q-5.2 11.5-8.7 10.7-3.5-0.7-18.5-7.4-15-6.8-15-7.8t-7.5-5.2l-7.5-4.3-1-0.3-1-0.2v-2l-1-0.2-1-0.3-2-1-0.2-0.3-0.3-0.2v2l1 2 0.3 0.2 0.4 0.6 0.6 0.4 0.4 0.6 0.6 0.4 0.4 0.6 0.6 0.4 0.4 0.6q0.3 0.2 5 4.2 4.8 4 5 5 0.3 1 3 2.5 2.8 1.5 3 2.5 0.3 1 8 7 7.8 6 8 7 0.3 1 5.8 6t9.2 8.5q3.8 3.5 7.6 9.5 3.7 6 6.2 13.5t1.8 15q-0.8 7.5-5.8 9.3-5 1.7-11 1.7t-37.2-31.7q-31.3-31.8-35-35.3-3.8-3.5-4-4.5-0.3-1-1.6-1.5-1.2-0.5-1.4-1.5-0.3-1-4-4-3.8-3-3.8-4v-1l-1-0.2-1-0.3-0.2-0.3-0.6-0.4-0.4-0.6-0.6-0.4-0.4-0.6-0.6-0.4-0.4-0.6-0.3-0.2 1 13q1 13 5.5 26.5t14.5 34 14 34 5 23 0.5 36.5-6.5 66.5-10 58.5-11 38.5-10 49.5-5.5 50.5-4.8 24.5q-2.2 4-7.2 6.8-5 2.7-6 3.2l-3 1.5-1 0.3-1 0.2 0.2 1 0.3 1 0.3 0.2 0.2 0.3 2 1 25.5 13.5q25.5 13.5 27 14l1.5 0.5 0.2 0.3 0.6 0.4 0.4 0.6 0.6 0.4 0.2 0.3-0.2 0.3-0.6 0.4-0.4 0.6-0.3 0.2-1 2-0.3 0.2-0.4 0.6-0.3 0.2-1.3 2q-1.2 2-8.7 6.8-7.5 4.7-11.5 5.2t-4 0.8v0.2h-31v-0.5l-9-1-3-0.5q-3-0.5-12-2.5t-20.2-6.7q-11.3-4.8-25-10-13.8-5.3-39.3-9.3t-28-6-4.7-6.3q-2.3-4.2-2.8-17.2t0.5-23 10.5-63.5 16.5-80 14.5-43.5 9.5-24.5 2.5-38-0.5-37.5-4-13.5-9.7-14.7q-6.8-8.3-17.3-17.3t-18.5-12.7q-8-3.8-8-4.8t-1-1.2q-1-0.3-7.2-6.6-6.3-6.2-11.3-14.7t-8-22-3-49.5-1-40-3.5-8-8.2-4.8q-5.8-0.7-12.8 1.3t-18 2.5-20.5-3.5-24.5-15.7q-15-11.8-15.2-12.8-0.3-1-1.6-1.5-1.2-0.5-1.4-1.5-0.3-1-1.6-1.5-1.2-0.5-7-7.5-5.7-7-12.2-17t-15-22.5-20.2-24.3q-11.8-11.7-16.6-17.4-4.7-5.8-7-7.8-2.2-2-3.7-4.5l-1.5-2.5v-3h0.5l0.5-5q0.5-5 1.5-22.5t2.5-28.5 5.2-21q3.8-10 4.8-10t2-1.8q1-1.7 4.5-5.4 3.5-3.8 7-5 3.5-1.3 15.5-4.3t20-7.3q8-4.2 8.5-5.4 0.5-1.3 4-5 3.5-3.8 11.3-9.8 7.7-6 13-7.8 5.2-1.7 10-4.4 4.7-2.8 4.7-15.3t-6-33.5-6.5-31 3.2-20q3.8-10 4.8-10t3.8-4.5q2.7-4.5 7-7.5 4.2-3 4.2-4t7.5-4.8q7.5-3.7 22-7z"/></symbol>
+  <symbol id="sil-jump" viewBox="0 0 992 1008"><path d="m85 0.2v-0.2h18l5.2 14q5.3 14 8.3 45t6 61.5 5.5 38.5 3 9.5l0.5 1.5 0.3 0.2 0.2 0.3h1l4-1 5.8-2.7q5.7-2.8 7.4-5.8 1.8-3 7.8-7.8 6-4.7 7-5 1-0.2 3-2.4 2-2.3 11.5-7.3t20-4.5 16.7 4.2q6.3 3.8 9 7 2.8 3.3 4.3 3.6 1.5 0.2 5.5 5 4 4.7 15 12.7t19 12 26.5 12.3q18.5 8.2 18.5 9.2t4.8 4.5q4.7 3.5 10.4 11.5 5.8 8 7 8.5 1.3 0.5 4 4.3 2.8 3.7 5.3 7.4 2.5 3.8 5.7 6.3 3.3 2.5 3.6 3.5 0.2 1 5 4.5 4.7 3.5 20.4 15 15.8 11.5 18.3 14.3 2.5 2.7 8.3 8.4 5.7 5.8 12.4 12.6 6.8 6.7 16.3 13.7t21 14.5 15.7 11.2q4.3 3.8 4.6 4l0.4 0.6 0.6 0.4 0.2 0.3 1 0.3 1 0.2 0.2-1.5 0.3-1.5 8-12.5q8-12.5 18.3-30.5 10.2-18 12-19.5 1.7-1.5 4.7-5t6.3-6.7q3.2-3.3 9.7-7.3t26-8 34.5-6.5 25-5.5 11-3.5l1-0.5 0.2-0.3 0.6-0.4 0.4-0.6 0.3-0.2v-2l-8.5-18q-8.5-18-13.5-32t-8.5-25.5-4.5-20-0.5-24.5 2-22.5 6.2-14.7q4.8-8.3 9.3-13.3t10.5-9 16-8 25-6.5 41.5-2.5 40.5 3 22.5 6.7q8.5 3.8 8.5 4.8t6 5.8q6 4.7 11.8 15 5.7 10.2 7.2 18.7t1 28.5-3 34.5-7.5 34-5.5 21l-0.5 1.5-0.3 1-0.2 1 1 0.2 1 0.3 25.5 1.5q25.5 1.5 38.7 7.8 13.3 6.2 32.6 16 19.2 9.7 34.7 15.7t23.3 10.7q7.7 4.8 11.7 7.8t8 9.5 5 10.5 0.5 17-3.5 24.5-8.5 31.5-7.5 28.5-6.5 17.5-8.5 13.5-7.7 8.3q-3.8 3.7-6 5-2.3 1.2-5 4-2.8 2.7-6.3 7-3.5 4.2-5.3 5.2-1.7 1-3 4-1.2 3-3.4 5-2.3 2-7.3 10.5t-5.3 10.5q-0.2 2-1.2 2t-6.2 7q-5.3 7-11.6 12.2-6.2 5.3-15 9-8.7 3.8-11.7 5.8t-7.5 9-3.5 11 2.3 4.5q1.2 0.5 4.7 4.7 3.5 4.3 8.5 8.3t6.5 4.3q1.5 0.2 1.5 1.2t29.5 16.2q29.5 15.3 43.5 18.8t19.5 4 21 0.8l15.5 0.2 1.5 0.2 1.5 0.3-0.2 0.3-0.6 0.4-0.4 0.6-0.6 0.4-0.4 0.6-0.6 0.4-0.4 0.6-0.6 0.4-0.4 0.6-0.6 0.4-0.4 0.6-0.6 0.4-0.2 0.3-1 0.5q-1 0.5-5 2.8-4 2.2-4 3.2t-8.5 3.8q-8.5 2.7-20 3.2t-18.5-1-16.2-5.2q-9.3-3.8-14-5.8-4.8-2-4.8-3t-4-3.2q-4-2.3-16-11.8t-16.5-13.5-21-9.5l-16.5-5.5-0.2 0.3-0.3 0.2-2 6q-2 6-1.5 11.5t2.2 8.7q1.8 3.3 4.6 6 2.7 2.8 11.7 23.3t17 40 26.3 63.7q18.2 44.3 23.7 51.8t9.5 12 5 4.8q1 0.2 5.2 8.7 4.3 8.5 9.3 24.5t12.5 43 7 41.5-5.2 22.7q-4.8 8.3-10.3 15.8t-65.5 13.5-87 11.5-44.5 10.5-42.5 11.5-33.5 8-13.5 2l-5 0.5v0.5h-13l-0.2-2.5-0.3-2.5-0.5-1.5q-0.5-1.5-11-30.5t-39.8-31.2q-29.2-2.3-41.7 0.2t-18 5.2q-5.5 2.8-5.5 3.8t-2 1.2q-2 0.3-10 5.8t-13.2 10.8q-5.3 5.2-16 16.4-10.8 11.3-19.3 16.8t-15.5 6-10.2-1.8q-3.3-2.2-7.3-9.2t-5.5-20.5 10-25 19.8-21.5q8.2-10 9.2-10.2 1-0.3 3.2-4 2.3-3.8 5.8-10.8t5.5-16 4-13 9.7-8.2q7.8-4.3 18.8-4.8t31 2.5 46 3 42.5-3 32.5-7.5 29.5-10.5l13.5-6 0.2-0.3 0.3-0.2v-2l-0.5-1.5q-0.5-1.5-1.5-3t-9-14-10.7-15q-2.8-2.5-4.6-6-1.7-3.5-4.4-8-2.8-4.5-3.8-4.7-1-0.3-6-8.6-5-8.2-6-8.2t-3.8-6q-2.7-6-13.7-31.5t-19-37-11-14.5-8.3-7.8q-5.2-4.7-16.2-11.7t-23.5-15.5-20.5-16.5-10-11-5.5-6.7q-3.5-3.8-12-10.6-8.5-6.7-21-13.7t-28-7-28.5 6.5-17.5 8.8q-4.5 2.2-4.5 3.2t-6 4.8q-6 3.7-8.5 6.4-2.5 2.8-4 3-1.5 0.3-4 3-2.5 2.8-6 4.6-3.5 1.7-4 3-0.5 1.2-1.5 1.4-1 0.3-10.8 9.6-9.7 9.2-20.2 17.7t-22.2 13.3q-11.8 4.7-32.8 5.7t-28.8-7.3q-7.7-8.2-14.4-12-6.8-3.7-16.8-4.2l-10-0.5 0.2-0.3 0.6-0.4 0.2-0.3 4-2 0.2-0.3 0.6-0.4 0.2-0.3 1-0.5q1-0.5 4-2.5l3-2 0.2-0.3 0.3-0.2 1-3 1-2v-2l-0.3-0.2-0.2-0.3-6.5-0.5q-6.5-0.5-12 0l-5.5 0.5-0.2 0.3-0.6 0.4-0.4 0.6-0.6 0.4-0.4 0.6-0.6 0.4-0.2 0.3h-2l0.2-0.3 0.3-0.2 1-2 0.3-0.2 0.4-0.6 0.3-0.2 1-2 0.3-0.2 0.4-0.6 0.3-0.2 0.5-2q0.5-2 1.8-4 1.2-2 23.2-4.5t23.8-7q1.7-4.5 2-10.5 0.2-6 6.7-7.2 6.5-1.3 37.5-2.3t35.2-7.7q4.3-6.8 8.6-16.3 4.2-9.5 5.2-9.5t2.2-2.5q1.3-2.5 10.3-14t11.7-14q2.8-2.5 3.6-5.5 0.7-3-4-12.5-4.8-9.5-5.8-9.5t-1.2-1q-0.3-1-7.8-10.5t-23.8-24.3q-16.2-14.7-18.7-17.4-2.5-2.8-3.5-3-1-0.3-10.8-7.6-9.7-7.2-26-18.4-16.2-11.3-18.2-13.6-2-2.2-6-3.7t-4-2.5-10-7.2q-10-6.3-22.5-14.8t-27.7-19.2q-15.3-10.8-19-12.8-3.8-2-4-3-0.3-1-8-7.2-7.8-6.3-22.6-22-14.7-15.8-27.4-33.8-12.8-18-14.6-19-1.7-1-7.4-5.2-5.8-4.3-28.3-12.8t-25.3-16.2q-2.7-7.8-5.7-34.3t-7.5-43-11.8-38.5l-7.2-22v-16h0.5l1-6 1-2 7.3-8.2q7.2-8.3 11.2-10.6 4-2.2 4-3.2t6.5-4.2q6.5-3.3 16.5-8.6 10-5.2 10-6.2t3.5-2.2q3.5-1.3 11-7.8t10-7 2.5-0.8z"/></symbol>
+</svg>
+<a class="draft-flag" href="../">デザイン案1　｜　3案の一覧へ</a>
+
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="seal" aria-hidden="true">正</span><span><b>正道会館 大阪東道場</b><small>守口教室・今福教室</small></span></a>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <a href="#kokoro">道場の心</a><a href="#bu">稽古の部</a><a href="#kancho">館長</a><a href="#basho">稽古日と場所</a><a href="#nisshi">稽古日誌</a><a href="#faq">問答</a>
+    </nav>
+    <a class="hd-cta" href="#contact">体験を申し込む</a>
+    <button class="menu-btn" id="menuBtn" aria-controls="gnav" aria-expanded="false"><span></span><i class="sr">メニュー</i></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- 最初の画面 -->
+<section class="fv" id="fv">
+  <div class="fv-bg"><img src="../img/hall.webp" srcset="../img/hall-sm.webp 900w, ../img/hall-md.webp 1440w, ../img/hall.webp 1920w" sizes="100vw" width="1920" height="1280" alt="庭に面した、畳の広い道場" fetchpriority="high"></div>
+  <div class="mist m1"></div><div class="mist m2"></div>
+  <div class="fall" aria-hidden="true">
+    <i style="--x:12%;--d:21s;--dl:-3s;--s:7px"></i><i style="--x:28%;--d:26s;--dl:-12s;--s:5px;--c:rgba(243,237,225,.35)"></i>
+    <i style="--x:47%;--d:19s;--dl:-8s;--s:9px"></i><i style="--x:63%;--d:24s;--dl:-1s;--s:6px;--c:rgba(155,43,29,.5)"></i>
+    <i style="--x:78%;--d:28s;--dl:-16s;--s:8px"></i><i style="--x:90%;--d:22s;--dl:-6s;--s:5px;--c:rgba(243,237,225,.3)"></i>
+  </div>
+  <div class="fv-in">
+    <div class="fv-art" aria-hidden="true">
+      <svg class="enso" viewBox="0 0 400 400"><defs><filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter></defs><g class="enso-spin">
+        <path class="p1" filter="url(#rough)" pathLength="1" d="M300 92c46 34 66 96 50 158-18 70-88 116-162 108C112 350 54 292 50 214 46 136 104 70 182 58c30-4 58 0 82 10"/>
+        <path class="p2" filter="url(#rough)" pathLength="1" d="M90 300c26 36 66 58 112 60"/>
+        <path class="p3" pathLength="1" d="M330 140c18 36 20 80 4 118"/>
+      </g></svg>
+      <svg class="fv-sil" viewBox="0 0 997 1003"><g><use href="#sil-kick"/></g></svg>
+    </div>
+    <div class="fv-copy">
+      <h1 class="js-split" id="fvTtl"><span class="ln">心を正し、</span><span class="ln">道を修める。</span></h1>
+      <p class="fv-sub">守口・城東の空手道場　正道会館 大阪東道場</p>
+    </div>
+  </div>
+  <div class="fv-foot">
+    <div class="fv-trial">
+      <p>体験　一回 <b>1,000</b>円<br>入門されたら、お返しします。</p>
+      <a class="btn btn-gold" href="#contact">体験を申し込む<span class="arw"></span></a>
+    </div>
+    <div class="scroll-ind">下へ<i></i></div>
+  </div>
+</section>
+
+<!-- 道場の心 -->
+<section class="sec washi kokoro" id="kokoro">
+  <div class="blot" style="width:520px;height:520px;left:-160px;top:80px"></div>
+  <div class="blot" style="width:420px;height:420px;right:-120px;bottom:40px;animation-duration:38s;animation-direction:alternate-reverse"></div>
+  <div class="wrap">
+    <div class="sec-hd reveal"><span class="sec-no">其の一</span><h2 class="sec-ttl">道場の心<small>大阪東道場が大切にしていること</small></h2></div>
+    <div class="lead-wrap">
+      <p class="big-lead brush">和気あいあいと、<br>ときに<em>厳しく</em>。</p>
+      <p class="reveal d1">お子さまから大人まで、和気あいあいとした雰囲気で稽古できる道場を目指しています。指導者が愛情をもって、やさしく、ときには厳しく教えます。安全に十分気を配り、一人ひとりの目的とレベルに合わせた「楽しめる空手」が基本です。親子で通うご家族もたくさんいます。</p>
+    </div>
+    <ul class="three">
+      <li class="reveal"><span class="kanji brush">礼</span><p class="txt"><b>礼にはじまる</b>挨拶をする。返事をする。人の話を聞く。稽古は、この基本から。</p></li>
+      <li class="reveal d1"><span class="kanji brush">節</span><p class="txt"><b>けじめを知る</b>やさしく、ときには厳しく。集中する時間と、笑う時間を分けて。</p></li>
+      <li class="reveal d2"><span class="kanji brush">和</span><p class="txt"><b>和をつくる</b>先輩と後輩、子どもと大人。年齢をこえて、ともに汗を流す。</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 三つの部 -->
+<section class="sec dark bu" id="bu">
+  <span class="bg-kanji" aria-hidden="true">稽古</span>
+  <div class="wrap">
+    <div class="sec-hd reveal"><span class="sec-no">其の二</span><h2 class="sec-ttl">三つの部<small>年齢と目的に合わせて選べます</small></h2></div>
+    <div class="scrolls">
+      <article class="jiku reveal"><span class="himo"></span>
+        <figure><img src="../img/k-class1-2.webp" width="750" height="750" alt="子どもが上段蹴りの稽古をしている様子" loading="lazy" decoding="async"></figure>
+        <p class="tag">子ども</p><h3>ジュニアの部</h3>
+        <p>挨拶や返事など、礼儀を大切に。大きな声を出して、楽しく体を動かします。</p>
+        <dl><dt>対象</dt><dd>小学生ほか</dd><dt>月謝</dt><dd><b>5,500</b>円（税込）</dd></dl>
+      </article>
+      <article class="jiku reveal d1"><span class="himo"></span>
+        <figure><img src="../img/k-class2-1.webp" width="750" height="750" alt="大人どうしの組手の稽古" loading="lazy" decoding="async"></figure>
+        <p class="tag">中学生以上</p><h3>一般の部</h3>
+        <p>運動不足やストレスの解消に。体力に合わせて稽古します。試合を目指すこともできます。</p>
+        <dl><dt>対象</dt><dd>中学生以上</dd><dt>月謝</dt><dd><b>6,600</b>円（税込）</dd></dl>
+      </article>
+      <article class="jiku reveal d2"><span class="himo"></span>
+        <figure><img src="../img/k-class3-3.webp" width="750" height="750" alt="女性がミットに蹴りを入れるエクササイズ" loading="lazy" decoding="async"></figure>
+        <p class="tag">女性限定</p><h3 class="sm">KARATEエクササイズ</h3>
+        <p>空手の動きを使ったエクササイズ。道着・気合・組手はありません。スポーツウエアでどうぞ。</p>
+        <dl><dt>対象</dt><dd>12歳以上の女性</dd><dt>費用</dt><dd><b>1,000</b>円／1回</dd></dl>
+      </article>
+    </div>
+    <div class="bu-foot reveal"><span>入会金 <b>11,000</b>円（税込）</span><span>体験 <b>1,000</b>円（入門されたらお返しします）</span></div>
+  </div>
+</section>
+
+<!-- 館長 -->
+<section class="sec washi kancho" id="kancho">
+  <div class="blot" style="width:600px;height:600px;right:-200px;top:-100px"></div>
+  <div class="wrap grid">
+    <figure class="ph reveal"><img src="../img/k-msg.webp" width="427" height="319" alt="館長 山根丈始" loading="lazy" decoding="async"><figcaption>館長</figcaption></figure>
+    <div>
+      <div class="sec-hd reveal" style="margin-bottom:30px"><span class="sec-no">其の三</span><h2 class="sec-ttl">館長<small>指導する人</small></h2></div>
+      <p class="name min reveal">山根 丈始</p>
+      <p class="rank reveal d1">正道会館 弐段</p>
+      <ol class="nenpyo reveal d2">
+        <li><time>1997年</time><span>正道会館に入門</span></li>
+        <li><time>2009年</time><span>今福教室を開く</span></li>
+        <li><time>2016年</time><span>大阪東道場の館長に</span></li>
+        <li><time>2017年</time><span>守口教室を開く<br>全日本大会 マスターズクラス39歳以下の部 優勝</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<div class="band" id="band">
+  <img src="../img/group.webp" srcset="../img/group-sm.webp 900w, ../img/group.webp 1600w" sizes="100vw" width="1600" height="590" alt="道着を着た子どもと大人の門下生の集合写真" loading="lazy" decoding="async">
+  <p>子どもから大人まで、ともに。<small>年齢・性別を問わず、楽しめる空手を</small></p>
+</div>
+
+<!-- 稽古日と場所 -->
+<section class="sec washi basho" id="basho">
+  <div class="wrap">
+    <div class="sec-hd reveal"><span class="sec-no">其の四</span><h2 class="sec-ttl">稽古日と場所<small>毎週土曜日、ふたつの教室で</small></h2></div>
+    <div class="rooms">
+      <div class="room reveal"><div class="room-in">
+        <figure><img src="../img/k-moriguchi.webp" width="800" height="600" alt="守口教室で正座する子どもたち" loading="lazy" decoding="async"></figure>
+        <h3>守口教室<span>ジュニア・一般</span></h3>
+        <p class="time">毎週土曜　17:00〜19:00</p>
+        <table><tr><th>場所</th><td>守口市西部コミュニティセンター 多目的ホール</td></tr><tr><th>住所</th><td>大阪府守口市文園町8-8</td></tr></table>
+      </div></div>
+      <div class="room reveal d1"><div class="room-in">
+        <figure><img src="../img/k-imafuku.webp" width="800" height="600" alt="今福教室の稽古場" loading="lazy" decoding="async"></figure>
+        <h3>今福教室<span>ジュニア・一般</span></h3>
+        <p class="time">毎週土曜　10:00〜12:00</p>
+        <table><tr><th>第1・第2土曜</th><td>南関目公園集会場<br>大阪市城東区関目2-4-32</td></tr><tr><th>第3・第4土曜</th><td>聖賢会館<br>大阪市城東区今福西3-1-9</td></tr></table>
+      </div></div>
+    </div>
+    <div class="ex reveal"><h3>KARATE<br>エクササイズ</h3><p>毎月1回 15:00〜16:00／12歳以上の女性限定<br>場所はお問い合わせください</p><p class="fee"><b>1,000</b>円／1回</p></div>
+    <p class="note reveal">※稽古は月4回です。5週ある月は、最後の週がお休みです。</p>
+  </div>
+</section>
+
+<!-- 体験の流れ -->
+<section class="sec dark flow" id="flow">
+  <div class="wrap">
+    <div class="sec-hd reveal"><span class="sec-no">其の五</span><h2 class="sec-ttl">体験の流れ<small>はじめての方も、お子さまだけの参加も大丈夫です</small></h2></div>
+    <div class="makimono-wrap reveal-roll" id="roll">
+      <div class="makimono">
+        <ol class="steps">
+          <li><span class="no">其の一</span><h3>申し込む</h3><p>電話・LINE・フォームから、教室と日にちをお知らせください。</p></li>
+          <li><span class="no">其の二</span><h3>支度する</h3><p>動きやすい服装と飲み物だけ。道着はいりません。</p></li>
+          <li><span class="no">其の三</span><h3>体験する</h3><p>基本の突き・蹴りから。指導者がそばにつき、レベルに合わせて進めます。</p></li>
+          <li><span class="no">其の四</span><h3>入門する</h3><p>続けたいと思ったら入門の手続き。体験の千円はお返しします。</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="flow-cta reveal"><p>体験　一回<b>1,000</b>円</p><a class="btn btn-gold" href="#contact">体験を申し込む<span class="arw"></span></a></div>
+  </div>
+</section>
+
+<!-- 稽古日誌 -->
+<section class="sec washi nisshi" id="nisshi">
+  <div class="wrap">
+    <div class="sec-hd reveal"><span class="sec-no">其の六</span><h2 class="sec-ttl">稽古日誌<small>毎週の稽古のようすを、指導員が綴ります</small></h2></div>
+    <div class="list">
+      <a href="#" class="reveal"><span class="date">二〇二六・五・三十</span><div><figure><img src="../img/k-3143.webp" width="338" height="600" alt="ミットに蹴りを入れる稽古" loading="lazy" decoding="async"></figure><span class="cat">守口教室</span><h3>中段蹴りのミット稽古。6月の昇級審査に向けて</h3></div></a>
+      <a href="#" class="reveal d1"><span class="date">二〇二六・五・九</span><div><figure><img src="../img/k-3165.webp" width="338" height="600" alt="道着で稽古する子どもたち" loading="lazy" decoding="async"></figure><span class="cat">守口教室</span><h3>春に入門した3人の道着が届きました</h3></div></a>
+      <a href="#" class="reveal d2"><span class="date">二〇二六・五・九</span><div><figure><img src="../img/k-3190.webp" width="338" height="600" alt="少年部の蹴りの稽古" loading="lazy" decoding="async"></figure><span class="cat">今福教室</span><h3>少年部はミドルキックが鋭くなってきました</h3></div></a>
+    </div>
+    <p class="more reveal"><a class="btn" href="#">稽古日誌をすべて見る<span class="arw"></span></a></p>
+  </div>
+</section>
+
+<!-- 問答 -->
+<section class="sec washi faq" id="faq" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-hd reveal"><span class="sec-no">其の七</span><h2 class="sec-ttl">問答<small>よくあるご質問</small></h2></div>
+    <div class="qa reveal">
+      <details><summary><span class="q">問</span>運動が苦手でも大丈夫ですか？</summary><div class="a"><span class="k">答</span><p>大丈夫です。体力やレベルに合わせて稽古します。基本の動きから、ていねいに教えます。</p></div></details>
+      <details><summary><span class="q">問</span>試合には出ないといけませんか？</summary><div class="a"><span class="k">答</span><p>出なくても大丈夫です。出たい方は、試合にも挑戦できます。</p></div></details>
+      <details><summary><span class="q">問</span>親子で習えますか？</summary><div class="a"><span class="k">答</span><p>はい。親子で通っているご家族もたくさんいます。</p></div></details>
+      <details><summary><span class="q">問</span>入門するときに必要なものは？</summary><div class="a"><span class="k">答</span><p>入会金（11,000円・税込）、口座振替のための通帳と届け出の印鑑、空手衣とサポーターの費用です。</p></div></details>
+      <details><summary><span class="q">問</span>女性だけのクラスはありますか？</summary><div class="a"><span class="k">答</span><p>12歳以上の女性限定の「KARATEエクササイズ」があります。道着・気合・組手はなく、スポーツウエアで参加できます。</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 体験の申込み -->
+<section class="sec washi contact" id="contact" style="padding-top:60px">
+  <div class="blot" style="width:560px;height:560px;left:-200px;bottom:0"></div>
+  <div class="wrap grid">
+    <div class="side">
+      <div class="sec-hd reveal" style="margin-bottom:40px"><span class="sec-no">其の八</span><h2 class="sec-ttl">体験の申込み<small>お気軽にどうぞ</small></h2></div>
+      <p class="big brush">まずは一度、<br>道場の空気を。</p>
+      <p class="reveal">体験は1回1,000円。入門されたらお返しします。見学だけのご相談も歓迎です。</p>
+      <p class="tel reveal"><small>お電話でも（ダミーの番号です）</small>080-0000-0000</p>
+      <svg class="sil-wrap" viewBox="0 0 992 1008" aria-hidden="true"><g><use href="#sil-jump"/></g></svg>
+    </div>
+    <form class="form reveal" id="form" novalidate>
+      <div class="form-in">
+        <div class="hp" aria-hidden="true"><label>空欄のまま<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="f-row"><label for="f-name">お名前<span class="req">必須</span></label><input id="f-name" type="text" name="name" autocomplete="name" required></div>
+        <div class="f-row"><label for="f-kana">ふりがな<span class="req">必須</span></label><input id="f-kana" type="text" name="kana" required></div>
+        <div class="f-row"><label for="f-tel">電話番号<span class="req">必須</span></label><input id="f-tel" type="tel" name="tel" autocomplete="tel" inputmode="tel" required></div>
+        <div class="f-row"><label for="f-mail">メール<span class="req">必須</span></label><input id="f-mail" type="email" name="email" autocomplete="email" required></div>
+        <div class="f-row"><span class="lbl">希望の教室<span class="req">必須</span></span><div class="choices"><label><input type="radio" name="room" value="守口" required>守口教室</label><label><input type="radio" name="room" value="今福">今福教室</label><label><input type="radio" name="room" value="エクササイズ">KARATEエクササイズ</label></div></div>
+        <div class="f-row"><span class="lbl">参加する人<span class="req">必須</span></span><div class="choices"><label><input type="radio" name="who" value="子ども" required>子ども</label><label><input type="radio" name="who" value="大人">大人</label><label><input type="radio" name="who" value="親子">親子</label></div></div>
+        <div class="f-row"><label for="f-age">お子さまの年齢<span class="opt">任意</span></label><input id="f-age" type="text" name="age" placeholder="例）小学2年生"></div>
+        <div class="f-row"><label for="f-date">希望日<span class="opt">任意</span></label><input id="f-date" type="date" name="date"></div>
+        <div class="f-row"><label for="f-msg">ご質問<span class="opt">任意</span></label><textarea id="f-msg" name="message"></textarea></div>
+        <label class="consent"><input type="checkbox" name="agree" required><span><a href="#">プライバシーポリシー</a>に同意する</span></label>
+        <div class="ts" id="ts"><div class="ts-ph">ロボットではないことの確認</div></div>
+        <p class="ts-note">迷惑メール対策のため、ロボットではないことを確認しています（Cloudflare Turnstile）。</p>
+        <div class="f-submit"><button class="btn btn-fill" type="submit">内容を送信する<span class="arw"></span></button></div>
+        <p class="f-msg" id="fMsg" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft" id="access">
+  <svg class="ft-enso" viewBox="0 0 400 400" aria-hidden="true"><g class="enso-spin"><path pathLength="1" d="M318 112c34 40 44 98 24 150-24 62-92 104-160 96C108 350 52 290 50 214 48 140 100 76 172 60c52-12 104 2 140 38" fill="none" stroke="#f3ede1" stroke-width="22" stroke-linecap="round"/></g></svg>
+  <svg class="ft-sil" viewBox="0 0 992 1008" aria-hidden="true"><g><use href="#sil-jump"/></g></svg>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <a class="logo" href="#top"><span class="seal" aria-hidden="true">正</span><span><b>正道会館 大阪東道場</b><small>守口教室・今福教室</small></span></a>
+        <p style="margin-top:22px">電話：080-0000-0000（ダミー）</p>
+      </div>
+      <div><h3>守口教室</h3><p>毎週土曜 17:00〜19:00<br>守口市西部コミュニティセンター 多目的ホール<br>大阪府守口市文園町8-8</p><a class="map" href="#">地図を見る</a></div>
+      <div><h3>今福教室</h3><p>毎週土曜 10:00〜12:00<br>第1・第2土曜：南関目公園集会場（大阪市城東区関目2-4-32）<br>第3・第4土曜：聖賢会館（大阪市城東区今福西3-1-9）</p><a class="map" href="#">地図を見る</a></div>
+    </div>
+    <nav aria-label="フッターメニュー"><a href="#kokoro">道場の心</a><a href="#bu">稽古の部</a><a href="#kancho">館長</a><a href="#basho">稽古日と場所</a><a href="#nisshi">稽古日誌</a><a href="#faq">問答</a><a href="#contact">体験の申込み</a><a href="#">プライバシーポリシー</a></nav>
+    <p class="copy">© 正道会館 大阪東道場</p>
+  </div>
+</footer>
+
+<nav class="sp-bar" aria-label="お問い合わせ"><a href="tel:000-0000-0000"><b>電話</b>する</a><a href="#"><b>LINE</b>で聞く</a><a href="#contact"><b>体験</b>1,000円</a></nav>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement,shot=root.classList.contains('is-shot');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* 1文字ずつに分ける */
+  d.querySelectorAll('.js-split').forEach(function(el){
+    var i=0;el.querySelectorAll('.ln').forEach(function(ln){
+      var t=ln.textContent;ln.textContent='';ln.setAttribute('aria-hidden','true');
+      for(var k=0;k<t.length;k++){var s=d.createElement('span');s.className='ch';s.style.setProperty('--i',i++);s.textContent=t[k];ln.appendChild(s)}
+    });
+    var sr=d.createElement('span');sr.className='sr';sr.textContent='心を正し、道を修める。';el.appendChild(sr);
+  });
+  var fv=d.getElementById('fv');
+  requestAnimationFrame(function(){setTimeout(function(){fv.classList.add('is-go');d.getElementById('fvTtl').classList.add('is-in')},120)});
+  /* スクロールで出る */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+  d.querySelectorAll('.reveal,.brush,.reveal-roll').forEach(function(el){io.observe(el)});
+  /* 画面の外の動きを止める */
+  var po=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('is-paused',!e.isIntersecting)})});
+  d.querySelectorAll('.fv,.sec,.ft,.band').forEach(function(el){po.observe(el)});
+  /* ヘッダー */
+  var hd=d.getElementById('hd');
+  function onScroll(){hd.classList.toggle('is-solid',window.scrollY>window.innerHeight*.6);band()}
+  /* 写真の帯をゆっくり動かす */
+  var bandEl=d.getElementById('band'),bandImg=bandEl.querySelector('img'),ticking=false;
+  function band(){if(reduce||ticking)return;ticking=true;requestAnimationFrame(function(){var r=bandEl.getBoundingClientRect(),vh=window.innerHeight;if(r.bottom>0&&r.top<vh){var p=(r.top+r.height/2-vh/2)/vh;bandImg.style.transform='translateY('+(p*-9)+'%)'}ticking=false})}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var mb=d.getElementById('menuBtn');
+  mb.addEventListener('click',function(){var o=hd.classList.toggle('is-open');mb.setAttribute('aria-expanded',o)});
+  d.querySelectorAll('.gnav a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('is-open');mb.setAttribute('aria-expanded','false')})});
+  /* Turnstile はフォームが近づいたら読み込む */
+  var ts=d.getElementById('ts'),loaded=false;
+  function loadTs(){if(loaded||shot)return;loaded=true;
+    var w=d.createElement('div');w.className='cf-turnstile';w.setAttribute('data-sitekey','1x00000000000000000000AA');w.setAttribute('data-language','ja');w.setAttribute('data-callback','tsOk');ts.appendChild(w);
+    window.tsOk=function(){ts.classList.add('is-ready')};
+    var s=d.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js';s.async=true;s.defer=true;s.onload=function(){setTimeout(function(){ts.classList.add('is-ready')},400)};d.head.appendChild(s)}
+  var fo=new IntersectionObserver(function(es){if(es[0].isIntersecting){loadTs();fo.disconnect()}},{rootMargin:'600px 0px'});
+  fo.observe(d.getElementById('form'));
+  d.getElementById('form').addEventListener('submit',function(e){e.preventDefault();d.getElementById('fMsg').textContent='これはデザインの見本です。送信はされません。'});
+})();
+</script>
+</body>
+</html>

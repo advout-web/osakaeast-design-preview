@@ -10,24 +10,22 @@
 <style>
 *{box-sizing:border-box;margin:0}
 body{font-family:"Zen Kaku Gothic New",sans-serif;color:#22201d;background:#f4f2ee;line-height:1.9;letter-spacing:.03em;line-break:strict}
-.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 header{padding:56px 0 28px}
 .to{font-size:15px;color:#5e5a53}
 h1{font-size:clamp(24px,3.4vw,34px);line-height:1.5;margin:.3em 0 .6em}
-.lead{max-width:44em}
+.lead{max-width:46em}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:28px 0 40px}
-.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;flex-direction:column}
-.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid #e6e2da}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.1)}
+.card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid #e6e2da}
 .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:.5em;flex:1}
 .tag{font-size:13px;font-weight:700;color:#8a8378;letter-spacing:.12em}
 h2{font-size:20px;line-height:1.5}
-.copy{font-size:14px;color:#5e5a53}
 .body p{font-size:15px}
-.links{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.links{margin-top:auto;padding-top:10px}
 .btn{display:block;text-align:center;background:#22201d;color:#fff;text-decoration:none;font-weight:700;padding:.75em 1em;border-radius:6px}
 .btn:hover{background:#000}
-.sub{font-size:14px;text-align:center}
-.sub a{color:#22201d}
 .notes{background:#fff;border-radius:10px;padding:24px 28px;margin-bottom:40px}
 .notes h2{font-size:17px;margin-bottom:.4em}
 .notes ul{padding-left:1.2em}
@@ -40,51 +38,45 @@ footer{padding:20px 0 48px;font-size:13px;color:#7a756c}
 <header class="wrap">
   <p class="to">正道会館 大阪東道場　山根さま</p>
   <h1>ホームページのデザイン案（3案）</h1>
-  <p class="lead">雰囲気の違うデザインを3つお作りしました。パソコンでもスマートフォンでもご覧いただけます。気に入った案や、案ごとの「ここが良い」「ここは気になる」をお聞かせください。案を組み合わせることもできます。</p>
+  <p class="lead">方向の違うデザインを3つお作りしました。どの案も、背景や文字、イラストに動きを付けています。パソコンでもスマートフォンでもご覧いただけます。気に入った案や、案ごとの「ここが良い」「ここは気になる」をお聞かせください。案を組み合わせることもできます。</p>
 </header>
 <main class="wrap">
   <div class="cards">
     <article class="card">
-      <img src="thumb-a.jpg" alt="デザイン案Aの最初の画面" loading="lazy">
+      <img src="img/thumb-1.webp" width="960" height="600" alt="デザイン案1の最初の画面">
       <div class="body">
-        <span class="tag">デザイン案 A</span>
-        <h2>張り紙と帯</h2>
-        <p class="copy">「元気な挨拶から、空手をはじめよう。」</p>
-        <p>和紙のような地に、墨と朱。道場の掲示板のような、落ち着いた品のある雰囲気です。</p>
-        <div class="links">
-          <a class="btn" href="a/">トップページを見る</a>
-          <p class="sub"><a href="a/class.html">稽古案内・料金</a>　／　<a href="a/news-sample.html">稽古日誌の記事の例</a></p>
-        </div>
+        <span class="tag">デザイン案 1</span>
+        <h2>古風で、厳かに</h2>
+        <p>畳の大広間と墨の円相。和紙と金茶の色で、道場の格式と静けさを伝える案です。</p>
+        <div class="links"><a class="btn" href="1/">この案を見る</a></div>
       </div>
     </article>
     <article class="card">
-      <img src="thumb-b.jpg" alt="デザイン案Bの最初の画面" loading="lazy">
+      <img src="img/thumb-2.webp" width="960" height="600" alt="デザイン案2の最初の画面">
       <div class="body">
-        <span class="tag">デザイン案 B</span>
-        <h2>土曜日の習いごと</h2>
-        <p class="copy">「土曜日は、空手の日。」</p>
-        <p>白地に青と黄色の明るい雰囲気。お子さまの習いごとを探している保護者の方に向けた案です。</p>
-        <div class="links"><a class="btn" href="b/">トップページを見る</a></div>
+        <span class="tag">デザイン案 2</span>
+        <h2>誠実で、親しみやすく</h2>
+        <p>白に藍と山吹、帯の色を差し色に。お子さまと保護者の方が安心して申し込める案です。</p>
+        <div class="links"><a class="btn" href="2/">この案を見る</a></div>
       </div>
     </article>
     <article class="card">
-      <img src="thumb-c.jpg" alt="デザイン案Cの最初の画面" loading="lazy">
+      <img src="img/thumb-3.webp" width="960" height="600" alt="デザイン案3の最初の画面">
       <div class="body">
-        <span class="tag">デザイン案 C</span>
-        <h2>押忍</h2>
-        <p class="copy">「昨日の自分より、一歩前へ。」</p>
-        <p>黒と朱の力強い雰囲気。大人の方や、試合を目指す方にも響く案です。</p>
-        <div class="links"><a class="btn" href="c/">トップページを見る</a></div>
+        <span class="tag">デザイン案 3</span>
+        <h2>古風さを残して、今っぽく</h2>
+        <p>雑誌の表紙のような組み方に、白黒の写真と朱をひとさじ。大人の方にも響く案です。</p>
+        <div class="links"><a class="btn" href="3/">この案を見る</a></div>
       </div>
     </article>
   </div>
   <section class="notes">
     <h2>ご覧いただくときのお願い</h2>
     <ul>
-      <li>デザインの方向を決めるための見本です。電話・LINE・申込みのボタンは、まだつながっていません。</li>
-      <li>写真の場所は枠だけにしています。実際には、新しい稽古の写真が入ります。</li>
-      <li>文章・料金・稽古の日程は、今のホームページをもとに仮で入れています。料金は税込の表示にしています。電話番号はダミーです。</li>
-      <li>案Aだけ、トップのほかに「稽古案内・料金」と「稽古日誌の記事の例」も作っています。</li>
+      <li>デザインの方向を決めるための見本です。電話・LINE のボタンは、まだつながっていません。</li>
+      <li>申込みフォームには、迷惑メールを防ぐロボット対策（Cloudflare Turnstile）を付けています。見本なので、送信はされません。</li>
+      <li>写真は、今のホームページの写真と、商用利用できる素材の写真を使っています。イラストも商用利用できる素材です。</li>
+      <li>文章・料金・稽古の日程は、今のホームページをもとに仮で入れています。料金は税込で表示しています。電話番号はダミーです。</li>
       <li>このページは検索に出ないようにしています。</li>
     </ul>
   </section>

@@ -1,0 +1,22 @@
+素材の出典（2026-12-16 取得。元のファイルは 素材/元データ/）
+
+■ 写真：Unsplash（Unsplash License。商用可・クレジット不要）
+hall.webp / hall-sm.webp   Takafumi Yamashita   https://unsplash.com/photos/D5A-TwxRpUg
+beams.webp / beams-sm.webp chisato morino       https://unsplash.com/photos/ug5tPfDwCM0
+shoji.webp / shoji-sm.webp charlesdeluvio       https://unsplash.com/photos/hxNlMIzmgDI
+corridor.webp              Musa Ortaç           https://unsplash.com/photos/4jAhqZRzsVI
+belt.webp / belt-sm.webp   Nguyen Hung          https://unsplash.com/photos/FktPF6cwIWo
+fist.webp                  Nguyen Hung          https://unsplash.com/photos/iVTl2SylXG0
+washi.webp                 kiwihug              https://unsplash.com/photos/cqhXfrRHCPo
+
+■ イラスト：Pixabay（Pixabay コンテンツライセンス。商用可・クレジット不要）
+sil-jump.svg   Clker-Free-Vector-Images  Pixabay 312473
+sil-kick.svg   Clker-Free-Vector-Images  Pixabay 312474
+il-boy.webp    CreativeCanvasDesign      Pixabay 10492676（AI で作られた絵）
+il-woman.webp  CreativeCanvasDesign      Pixabay 10444206（AI で作られた絵）
+il-kids.webp   tanrica                   Pixabay 9850212（AI で作られた絵）
+
+■ 今のサイト（oosakaeast.com）の写真：山根さまの了承済み
+group.webp（top/mainimg.jpg の上を切り抜き）、k-*.webp（class/・common/・IMG_*）
+
+■ 自作：円相・筆の線・和の模様・帯の線などの SVG／CSS
