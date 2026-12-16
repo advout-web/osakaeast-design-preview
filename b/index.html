@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>守口市・城東区の子ども空手｜土曜日の習いごと｜正道会館 大阪東道場</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* 案B「土曜日の習いごと」：保護者向け。カレンダーの土曜（青）を主役に、明るく丸く */
+:root{--bg:#fbfaf6;--ink:#23272e;--ink2:#5a606b;--sat:#1f5fa8;--sat-l:#e6eef8;--sun:#f5c242;--sun-l:#fdf3d6;--red:#d2452f;--line:#e3e0d6;--green:#06c755;
+  --f:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;--ease:cubic-bezier(.34,1.4,.5,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);font-weight:500;color:var(--ink);background:var(--bg);line-height:1.9;letter-spacing:.04em;line-break:strict;overflow-wrap:anywhere}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--sat);outline-offset:3px}
+.draft-flag{position:fixed;left:12px;bottom:12px;z-index:90;background:var(--ink);color:#fff;font-size:12px;padding:4px 10px;border-radius:20px;opacity:.85}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4em;font-weight:700;text-decoration:none;border-radius:999px;padding:.85em 1.6em;line-height:1.3;transition:transform .25s var(--ease)}
+.btn:hover{transform:translateY(-3px)}
+.btn-sat{background:var(--sat);color:#fff;box-shadow:0 5px 0 #154780}
+.btn-line{background:var(--green);color:#0b2e17;box-shadow:0 5px 0 #049a42}
+.btn-w{background:#fff;color:var(--sat);box-shadow:0 5px 0 rgba(0,0,0,.15)}
+/* ヘッダー */
+.hd{position:sticky;top:0;z-index:50;background:rgba(251,250,246,.95);backdrop-filter:blur(6px)}
+.hd .wrap{display:flex;align-items:center;gap:22px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:18px;line-height:1.25}
+.logo small{display:block;font-size:11px;font-weight:500;color:var(--ink2)}
+.logo i{width:44px;height:44px;border-radius:14px;background:var(--sat);color:#fff;display:grid;place-items:center;font-style:normal;font-size:20px;transform:rotate(-6deg)}
+.gnav{margin-left:auto;display:flex;gap:6px}
+.gnav a{text-decoration:none;font-size:14.5px;font-weight:700;padding:8px 14px;border-radius:999px}
+.gnav a:hover{background:var(--sat-l)}
+/* FV */
+.fv{padding:40px 0 80px;position:relative;overflow:hidden}
+.fv::before{content:"";position:absolute;right:-180px;top:-120px;width:640px;height:640px;border-radius:50%;background:var(--sat-l);z-index:-1}
+.fv .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.kicker{display:inline-block;background:var(--sun);font-weight:900;padding:4px 16px;border-radius:999px;font-size:14px}
+.fv h1{font-weight:900;font-size:clamp(40px,5.2vw,68px);line-height:1.3;letter-spacing:.02em;margin:18px 0 18px}
+.fv h1 .sat{color:var(--sat);position:relative;display:inline-block}
+.fv h1 .sat::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.22em;background:var(--sun);z-index:-1;border-radius:4px}
+.fv p.lead{font-size:16.5px;color:var(--ink2)}
+.fv-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.fv-price{margin-top:22px;font-size:14.5px}
+.fv-price b{font-size:28px;color:var(--red);font-weight:900}
+.cal{background:#fff;border-radius:28px;box-shadow:0 24px 50px rgba(31,95,168,.16);padding:26px 26px 22px;position:relative;transform:rotate(1.5deg)}
+.cal-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.cal-head b{font-size:24px;font-weight:900}
+.cal-head span{font-size:13px;color:var(--ink2)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:14px}
+.cal-grid .dw{font-size:12px;font-weight:700;color:var(--ink2)}
+.cal-grid .dw.s{color:var(--sat)}.cal-grid .dw.u{color:var(--red)}
+.cal-grid .d{aspect-ratio:1/1.05;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;color:#9aa0aa}
+.cal-grid .d.sat{background:var(--sat);color:#fff;font-weight:900;opacity:0;transform:scale(.4);animation:stamp .5s var(--ease) forwards}
+.cal-grid .d.sat small{font-size:9.5px;font-weight:700;margin-top:3px;letter-spacing:0}
+.cal-grid .d.off{background:var(--line);color:var(--ink2)}
+.cal-grid .d.sat:nth-of-type(n){animation-delay:calc(var(--i)*.18s + .4s)}
+@keyframes stamp{to{opacity:1;transform:none}}
+.cal-foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;font-size:13px}
+.cal-foot span{background:var(--sat-l);color:var(--sat);font-weight:700;padding:3px 12px;border-radius:999px}
+.bubble{position:absolute;width:150px;height:150px;border-radius:50%;border:6px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.12);background:repeating-linear-gradient(135deg,#dfe6ee 0 10px,#e9eef4 10px 20px);display:grid;place-items:center;font-size:11.5px;text-align:center;color:var(--ink2);line-height:1.5}
+.bubble.a{left:-90px;bottom:-110px}.bubble.b{right:-40px;top:-70px;width:120px;height:120px}
+/* 悩み */
+.sec{padding:96px 0}
+.h2{text-align:center;margin-bottom:48px}
+.h2 small{display:block;color:var(--sat);font-weight:900;font-size:14px;letter-spacing:.2em}
+.h2 b{display:block;font-size:clamp(26px,3vw,38px);font-weight:900;line-height:1.45}
+.worries{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.worry{background:#fff;border-radius:24px;padding:28px 26px;border:2px solid var(--line)}
+.worry q{display:block;quotes:none;font-weight:900;font-size:18px;line-height:1.6;background:var(--sun-l);border-radius:16px;padding:14px 18px;position:relative;margin-bottom:20px}
+.worry q::after{content:"";position:absolute;left:28px;bottom:-12px;border:12px solid transparent;border-top-color:var(--sun-l);border-bottom:0}
+.worry p{font-size:15px}
+.worry p b{color:var(--sat)}
+/* クラス */
+.sec-blue{background:var(--sat);color:#fff}
+.sec-blue .h2 small{color:var(--sun)}
+.cls{display:grid;grid-template-columns:200px 1fr auto;gap:28px;align-items:center;background:#fff;color:var(--ink);border-radius:28px;padding:22px 30px 22px 22px;margin-bottom:18px}
+.cls .ph{aspect-ratio:1;border-radius:22px;background:repeating-linear-gradient(135deg,#dfe6ee 0 10px,#e9eef4 10px 20px);display:grid;place-items:center;font-size:12px;color:var(--ink2);text-align:center}
+.cls .age{display:inline-block;background:var(--sun);font-size:13px;font-weight:900;padding:2px 12px;border-radius:999px}
+.cls h3{font-size:26px;font-weight:900;margin:6px 0 4px}
+.cls p{font-size:14.5px;color:var(--ink2)}
+.cls .fee{text-align:right;white-space:nowrap}
+.cls .fee b{font-size:30px;font-weight:900;color:var(--sat)}
+.cls .fee small{display:block;font-size:12.5px;color:var(--ink2)}
+/* 体験の流れ */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
+.flow::before{content:"";position:absolute;left:12%;right:12%;top:38px;border-top:4px dotted var(--sat)}
+.step{text-align:center;position:relative}
+.step i{display:grid;place-items:center;width:76px;height:76px;margin:0 auto 14px;border-radius:50%;background:#fff;border:4px solid var(--sat);font-style:normal;font-weight:900;font-size:26px;color:var(--sat)}
+.step h3{font-size:19px;font-weight:900}
+.step p{font-size:14px;color:var(--ink2);margin-top:4px}
+.trial{margin-top:56px;background:var(--sun-l);border-radius:32px;padding:36px 40px;display:flex;align-items:center;gap:20px 40px;flex-wrap:wrap}
+.trial .p{font-weight:900;font-size:20px}
+.trial .p b{font-size:52px;color:var(--red);line-height:1}
+.trial .cta{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
+/* 時間割 */
+.week{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.slot{background:#fff;border-radius:24px;border:2px solid var(--line);padding:26px}
+.slot .t{font-size:30px;font-weight:900;color:var(--sat);line-height:1.2}
+.slot h3{font-size:19px;font-weight:900;margin:8px 0 6px}
+.slot p{font-size:14px;color:var(--ink2)}
+/* 最後 */
+.final{background:var(--sat);color:#fff;text-align:center;padding:80px 0;border-radius:48px 48px 0 0}
+.final h2{font-size:clamp(26px,3vw,36px);font-weight:900}
+.final p{margin:10px 0 28px}
+.final .cta{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.ft{background:#174a84;color:#d6e2f1;padding:40px 0 100px;font-size:13.5px}
+.sp-bar{display:none}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s var(--ease)}
+.reveal.is-in{opacity:1;transform:none}.no-js .reveal{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.cal-grid .d.sat{opacity:1;transform:none}}
+@media (max-width:960px){
+  .gnav{display:none}
+  .fv .wrap{grid-template-columns:1fr}
+  .worries,.week{grid-template-columns:1fr}
+  .cls{grid-template-columns:110px 1fr;padding:18px}
+  .cls .fee{grid-column:1/-1;text-align:left}
+  .flow{grid-template-columns:1fr 1fr;row-gap:32px}.flow::before{display:none}
+}
+@media (max-width:600px){
+  .sec{padding:72px 0}
+  .bubble{display:none}
+  .cal{padding:18px 14px;transform:none}
+  .cal-grid{gap:4px;font-size:12px}
+  .cal-grid .d.sat small{font-size:8px}
+  .trial{padding:26px 22px}.trial .cta{margin-left:0}
+  .sp-bar{display:grid;grid-template-columns:1fr 1fr 1.3fr;position:fixed;left:0;right:0;bottom:0;z-index:80}
+  .sp-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px 12px;font-size:12px;font-weight:700;text-decoration:none;min-height:58px}
+  .sp-bar b{font-size:15px}
+  .sp-bar .t{background:var(--ink);color:#fff}.sp-bar .l{background:var(--green);color:#0b2e17}.sp-bar .r{background:var(--red);color:#fff}
+  .draft-flag{bottom:70px}
+}
+.draft-flag{text-decoration:none}.draft-flag:hover{opacity:1}
+</style>
+</head>
+<body>
+<a class="draft-flag" href="../">デザイン案B　｜　3案の一覧へ</a>
+<header class="hd"><div class="wrap">
+  <a class="logo" href="#"><i>正</i><span>正道会館 大阪東道場<small>守口教室・今福教室</small></span></a>
+  <nav class="gnav"><a href="#class">クラスと料金</a><a href="#trial">体験の流れ</a><a href="#week">稽古日</a><a href="#">稽古日誌</a><a href="#">よくある質問</a></nav>
+  <a class="btn btn-sat" href="#trial">体験を申し込む</a>
+</div></header>
+
+<main>
+<section class="fv">
+  <div class="wrap">
+    <div>
+      <span class="kicker">守口市・大阪市城東区の空手道場</span>
+      <h1><span class="sat">土曜日</span>は、<br>空手の日。</h1>
+      <p class="lead">元気な挨拶と、しっかり汗をかく2時間。<br>子どもから大人まで、毎週土曜に稽古しています。</p>
+      <div class="fv-cta"><a class="btn btn-sat" href="#trial">体験を申し込む</a><a class="btn btn-line" href="#">LINEで聞いてみる</a></div>
+      <p class="fv-price">体験は1回 <b>1,000</b>円（入門されたら返金）</p>
+    </div>
+    <div style="position:relative">
+      <div class="bubble b">写真<br>礼をする子</div>
+      <div class="cal" aria-label="稽古のカレンダーの例">
+        <div class="cal-head"><b>1月の稽古</b><span>例：2027年1月</span></div>
+        <div class="cal-grid">
+          <span class="dw u">日</span><span class="dw">月</span><span class="dw">火</span><span class="dw">水</span><span class="dw">木</span><span class="dw">金</span><span class="dw s">土</span>
+          <span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d">1</span><span class="d sat" style="--i:0">2<small>稽古</small></span>
+          <span class="d">3</span><span class="d">4</span><span class="d">5</span><span class="d">6</span><span class="d">7</span><span class="d">8</span><span class="d sat" style="--i:1">9<small>稽古</small></span>
+          <span class="d">10</span><span class="d">11</span><span class="d">12</span><span class="d">13</span><span class="d">14</span><span class="d">15</span><span class="d sat" style="--i:2">16<small>稽古</small></span>
+          <span class="d">17</span><span class="d">18</span><span class="d">19</span><span class="d">20</span><span class="d">21</span><span class="d">22</span><span class="d sat" style="--i:3">23<small>稽古</small></span>
+          <span class="d">24</span><span class="d">25</span><span class="d">26</span><span class="d">27</span><span class="d">28</span><span class="d">29</span><span class="d off">30<small>休み</small></span>
+        </div>
+        <div class="cal-foot"><span>今福 10:00〜12:00</span><span>守口 17:00〜19:00</span></div>
+      </div>
+      <div class="bubble a">写真<br>親子で稽古</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="h2 reveal"><small>こんな方に</small><b>はじめての方が、ほとんどです。</b></div>
+    <div class="worries">
+      <div class="worry reveal"><q>うちの子、<br>挨拶が小さくて…</q><p>挨拶と返事を、いちばん大切にしています。<b>大きな声を出す</b>楽しさから始めます。</p></div>
+      <div class="worry reveal"><q>運動が苦手でも<br>ついていける？</q><p>体力とレベルに合わせて稽古します。<b>試合に出るかは自由</b>です。</p></div>
+      <div class="worry reveal"><q>親も一緒に<br>やってみたい。</q><p><b>親子で通うご家族</b>もたくさんいます。女性だけのクラスもあります。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-blue" id="class">
+  <div class="wrap">
+    <div class="h2 reveal"><small>CLASS</small><b>3つのクラスと料金</b></div>
+    <div class="cls reveal"><div class="ph">写真<br>子どもの稽古</div><div><span class="age">子ども</span><h3>ジュニアの部</h3><p>礼儀と挨拶、元気な声。先輩や大人と関わりながら、楽しく体を動かします。</p></div><div class="fee">月謝<br><b>5,500</b>円<small>税込・入会金 11,000円</small></div></div>
+    <div class="cls reveal"><div class="ph">写真<br>大人のミット</div><div><span class="age">中学生以上</span><h3>一般の部</h3><p>運動不足とストレスの解消に。試合を目指す方は大会にも出られます。</p></div><div class="fee">月謝<br><b>6,600</b>円<small>税込・入会金 11,000円</small></div></div>
+    <div class="cls reveal"><div class="ph">写真<br>エクササイズ</div><div><span class="age">12歳以上の女性</span><h3>KARATEエクササイズ</h3><p>道着・気合・組手なし。スポーツウエアで気軽に汗を流せます。月1回。</p></div><div class="fee">1回<br><b>1,000</b>円<small>1回ごと</small></div></div>
+  </div>
+</section>
+
+<section class="sec" id="trial">
+  <div class="wrap">
+    <div class="h2 reveal"><small>FIRST STEP</small><b>体験の流れ</b></div>
+    <div class="flow reveal">
+      <div class="step"><i>1</i><h3>申し込む</h3><p>電話・LINE・フォームで、教室と日にちを。</p></div>
+      <div class="step"><i>2</i><h3>動きやすい服で</h3><p>道着はいりません。飲み物を持ってきてください。</p></div>
+      <div class="step"><i>3</i><h3>体験する</h3><p>基本の突き・蹴りから。そばで教えます。</p></div>
+      <div class="step"><i>4</i><h3>入門する</h3><p>体験の1,000円はお返しします。</p></div>
+    </div>
+    <div class="trial reveal">
+      <p class="p">体験 1回 <b>1,000</b>円<br><small style="font-size:14px">入門されたら返金します</small></p>
+      <div class="cta"><a class="btn btn-sat" href="#">フォームで申し込む</a><a class="btn btn-line" href="#">LINEで申し込む</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="week" style="padding-top:0">
+  <div class="wrap">
+    <div class="h2 reveal"><small>SCHEDULE</small><b>稽古日と場所</b></div>
+    <div class="week">
+      <div class="slot reveal"><p>毎週土曜</p><div class="t">10:00〜12:00</div><h3>今福教室（城東区）</h3><p>第1・第2土曜：南関目公園集会場<br>第3・第4土曜：聖賢会館</p></div>
+      <div class="slot reveal"><p>毎週土曜</p><div class="t">17:00〜19:00</div><h3>守口教室（守口市）</h3><p>守口市西部コミュニティセンター<br>多目的ホール</p></div>
+      <div class="slot reveal"><p>毎月1回</p><div class="t">15:00〜16:00</div><h3>KARATEエクササイズ</h3><p>12歳以上の女性限定</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final"><div class="wrap">
+  <h2>今度の土曜日、体験してみませんか？</h2><p>体験は1回1,000円。見学のご相談もどうぞ。</p>
+  <div class="cta"><a class="btn btn-w" href="#">フォームで申し込む</a><a class="btn btn-line" href="#">LINEで申し込む</a></div>
+</div></section>
+</main>
+<footer class="ft"><div class="wrap">© 正道会館 大阪東道場　｜　電話 080-0000-0000（仮）</div></footer>
+<nav class="sp-bar"><a class="t" href="#"><b>電話</b>する</a><a class="l" href="#"><b>LINE</b>で聞く</a><a class="r" href="#trial"><b>体験</b>1,000円</a></nav>
+<script>
+document.documentElement.classList.remove('no-js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
+</script>
+</body>
+</html>
