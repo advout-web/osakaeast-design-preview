@@ -57,6 +57,28 @@ main,header,footer{position:relative;z-index:1}
 .hd-cta:hover .dot{background:var(--paper)}
 @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.45}}
 
+.gnav i,.gnav-cta,.menu-btn{display:none}
+@media (max-width:1180px){.gnav{gap:16px}}
+@media (max-width:1000px){
+  .menu-btn{display:grid;align-content:center;justify-items:center;gap:7px;width:44px;height:44px;border:1px solid var(--ink);border-radius:50%;background:var(--paper);cursor:pointer;flex:none}
+  .menu-btn span{display:block;width:18px;height:1.5px;background:var(--ink);transition:transform .5s var(--ease)}
+  .hd.is-open .menu-btn{background:var(--ink)}
+  .hd.is-open .menu-btn span{background:var(--paper)}
+  .hd.is-open .menu-btn span:nth-child(1){transform:translateY(4.25px) rotate(45deg)}
+  .hd.is-open .menu-btn span:nth-child(2){transform:translateY(-4.25px) rotate(-45deg)}
+  .hd.is-open{background:var(--paper);border-color:var(--line)}
+  .gnav{display:flex;flex-direction:column;gap:0;position:fixed;left:0;right:0;top:68px;height:calc(100dvh - 68px);overflow:auto;background:var(--paper);padding:10px 24px 40px;font-size:20px;letter-spacing:.12em;font-family:var(--jp);clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .7s var(--ease),visibility 0s .7s}
+  .hd.is-open .gnav{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .7s var(--ease)}
+  .gnav a{display:flex;align-items:baseline;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(14px);transition:opacity .5s,transform .6s var(--ease)}
+  .gnav a::after{display:none}
+  .hd.is-open .gnav a{opacity:1;transform:none}
+  .hd.is-open .gnav a:nth-child(2){transition-delay:.05s}.hd.is-open .gnav a:nth-child(3){transition-delay:.1s}.hd.is-open .gnav a:nth-child(4){transition-delay:.15s}.hd.is-open .gnav a:nth-child(5){transition-delay:.2s}.hd.is-open .gnav a:nth-child(6){transition-delay:.25s}.hd.is-open .gnav a:nth-child(7){transition-delay:.3s}.hd.is-open .gnav a:nth-child(8){transition-delay:.35s}
+  .gnav i{display:inline;font-style:normal;font-family:var(--en);font-weight:700;font-size:12px;letter-spacing:.1em;color:var(--shu)}
+  .gnav .gnav-cta{display:block;margin-top:26px;text-align:center;background:var(--ink);color:var(--paper);border:0;padding:18px;font-size:16px}
+}
+@media (max-width:640px){.gnav{top:60px;height:calc(100dvh - 60px)}}
+body.menu-open{overflow:hidden}
+
 /* ===== FV ===== */
 .fv{position:relative;min-height:max(720px,100svh);padding:110px 0 0;overflow:hidden}
 .fv-grid{position:absolute;inset:0;pointer-events:none}
@@ -299,6 +321,9 @@ main,header,footer{position:relative;z-index:1}
 .toc .t{font-family:var(--jp);font-size:19px;letter-spacing:.06em;line-height:1.6}
 .toc .arw{justify-self:end}
 .toc-more{margin-top:30px;display:flex;justify-content:flex-end}
+.toc-news{border-top-color:var(--shu)}
+.toc-news .c{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.toc-news a:first-child .c{background:var(--shu);border-color:var(--shu)}
 
 /* 08 FAQ */
 .faq-grid{display:grid;grid-template-columns:4fr 8fr;gap:60px}
@@ -376,7 +401,6 @@ textarea{min-height:110px;resize:vertical}
 
 /* スマホ */
 @media (max-width:1000px){
-  .gnav{display:none}
   .fv-copy{grid-column:1/13}
   .fv-photo{grid-column:4/13;grid-row:3;margin-top:30px}
   .fv-sub{grid-column:1/7;grid-row:3;align-self:end;width:100%;margin-bottom:-40px}
@@ -398,7 +422,7 @@ textarea{min-height:110px;resize:vertical}
   :root{--wrap:calc(100% - 36px)}
   body{font-size:15.5px}
   .hd .wrap{height:60px;gap:12px}
-  .hd-cta{padding:8px 12px;font-size:12px;white-space:nowrap;letter-spacing:.04em}
+  .hd-cta{display:none}
   .logo small{display:none}
   .logo b{white-space:nowrap;font-size:14px;letter-spacing:.06em}
   .logo{gap:8px}
@@ -474,10 +498,12 @@ html.is-shot .hd{position:absolute}
       <span class="logo-mark" aria-hidden="true">東</span>
       <span><b>正道会館 大阪東道場</b><small>SEIDOKAIKAN OSAKA EAST</small></span>
     </a>
-    <nav class="gnav" aria-label="メインメニュー">
-      <a href="#mind">道場の心</a><a href="#class">クラス</a><a href="#master">館長</a><a href="#schedule">稽古日と場所</a><a href="#journal">稽古日誌</a><a href="#faq">よくある質問</a>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <a href="#mind"><i>01</i>道場の心</a><a href="#class"><i>02</i>クラス</a><a href="#master"><i>04</i>館長</a><a href="#schedule"><i>05</i>稽古日と場所</a><a href="#journal"><i>07</i>稽古日誌</a><a href="#news"><i>08</i>お知らせ</a><a href="#faq"><i>09</i>よくある質問</a>
+      <a class="gnav-cta" href="#trial">体験を申し込む　¥1,000</a>
     </nav>
     <a class="hd-cta" href="#trial"><span class="dot" aria-hidden="true"></span>体験 1,000円</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-controls="gnav" aria-expanded="false" aria-label="メニューを開く"><span></span><span></span></button>
   </div>
 </header>
 
@@ -720,10 +746,25 @@ html.is-shot .hd{position:absolute}
   </div>
 </section>
 
-<!-- 08 FAQ -->
+<!-- 08 お知らせ -->
+<section class="sec news" id="news" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker reveal">08 — News</p>
+    <h2 class="h2 reveal" style="--d:1">お知らせ。</h2>
+    <div class="toc toc-news">
+      <a class="reveal" href="#news"><span class="d">2026.06.08</span><span class="c">審査</span><span class="t">6月20日、守口教室で昇級審査を行います</span><span class="arw" aria-hidden="true"></span></a>
+      <a class="reveal" style="--d:1" href="#news"><span class="d">2026.05.10</span><span class="c">行事</span><span class="t">6月に、外部の先生を招いて古式の型を学びます</span><span class="arw" aria-hidden="true"></span></a>
+      <a class="reveal" style="--d:2" href="#news"><span class="d">2026.05.10</span><span class="c">行事</span><span class="t">8月に、道場ではじめての大会運営を行います</span><span class="arw" aria-hidden="true"></span></a>
+      <a class="reveal" style="--d:3" href="#news"><span class="d">2026.04.12</span><span class="c">教室</span><span class="t">守口教室は9月末まで、庭窪コミュニティセンターで稽古します</span><span class="arw" aria-hidden="true"></span></a>
+    </div>
+    <div class="toc-more"><a class="btn" href="#news">お知らせをすべて見る<span class="arw" aria-hidden="true"></span></a></div>
+  </div>
+</section>
+
+<!-- 09 FAQ -->
 <section class="sec faq" id="faq" style="padding-top:0">
   <div class="wrap faq-grid">
-    <div><p class="kicker reveal">08 — Q &amp; A</p><h2 class="h2 reveal" style="--d:1">よくある<br>質問。</h2></div>
+    <div><p class="kicker reveal">09 — Q &amp; A</p><h2 class="h2 reveal" style="--d:1">よくある<br>質問。</h2></div>
     <div class="reveal" style="--d:1">
       <details><summary><span class="q">Q.01</span>運動が苦手でも大丈夫ですか？<span class="pm" aria-hidden="true"></span></summary><p>大丈夫です。体力やレベルに合わせて稽古します。基本の動きから、ていねいに教えます。</p></details>
       <details><summary><span class="q">Q.02</span>何歳から入れますか？<span class="pm" aria-hidden="true"></span></summary><p>ジュニアの部は小学生ほか、一般の部は中学生以上です。くわしくはお問い合わせください。</p></details>
@@ -734,11 +775,11 @@ html.is-shot .hd{position:absolute}
   </div>
 </section>
 
-<!-- 09 体験の申込み -->
+<!-- 10 体験の申込み -->
 <section class="sec form-sec" id="trial">
   <div class="wrap form-grid">
     <div class="form-side">
-      <p class="kicker reveal">09 — Trial</p>
+      <p class="kicker reveal">10 — Trial</p>
       <h2 class="h2 reveal" style="--d:1">まずは、<br>一度。</h2>
       <p class="reveal" style="--d:2">道場の空気を感じてください。体験は1回1,000円。入門されたらお返しします。</p>
       <div class="contacts reveal" style="--d:3">
@@ -778,7 +819,7 @@ html.is-shot .hd{position:absolute}
 <!-- アクセス -->
 <section class="sec" id="access" style="padding-bottom:clamp(80px,9vw,120px)">
   <div class="wrap">
-    <p class="kicker reveal">10 — Access</p>
+    <p class="kicker reveal">11 — Access</p>
     <h2 class="h2 reveal" style="--d:1">アクセス。</h2>
     <div class="access">
       <article class="reveal"><h3>守口教室</h3><dl><dt>場所</dt><dd>守口市西部コミュニティセンター 多目的ホール</dd><dt>住所</dt><dd>大阪府守口市文園町8-8</dd><dt>稽古</dt><dd>毎週土曜 17:00〜19:00</dd></dl><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AE%88%E5%8F%A3%E5%B8%82%E8%A5%BF%E9%83%A8%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC" target="_blank" rel="noopener">Google マップで見る<span class="arw" aria-hidden="true"></span></a></article>
@@ -793,7 +834,7 @@ html.is-shot .hd{position:absolute}
   <div class="wrap">
     <div class="ft-cols">
       <div><p><b style="font-family:var(--jp);font-weight:400;font-size:20px;letter-spacing:.14em;color:var(--paper)">正道会館 大阪東道場</b><br>守口教室：大阪府守口市文園町8-8<br>今福教室：大阪市城東区関目2-4-32／今福西3-1-9<br>電話：080-0000-0000</p></div>
-      <ul><li><a href="#mind">道場の心</a></li><li><a href="#class">クラス</a></li><li><a href="#master">館長</a></li><li><a href="#schedule">稽古日と場所</a></li><li><a href="#journal">稽古日誌</a></li></ul>
+      <ul><li><a href="#mind">道場の心</a></li><li><a href="#class">クラス</a></li><li><a href="#master">館長</a></li><li><a href="#schedule">稽古日と場所</a></li><li><a href="#journal">稽古日誌</a></li><li><a href="#news">お知らせ</a></li></ul>
       <ul><li><a href="#faq">よくある質問</a></li><li><a href="#trial">体験・お問い合わせ</a></li><li><a href="#trial">プライバシーポリシー</a></li><li><a href="#top">Instagram</a>／<a href="#top">Facebook</a>／<a href="#top">LINE</a></li></ul>
     </div>
     <p class="ft-copy">© Seidokaikan Osaka East</p>
@@ -809,6 +850,12 @@ html.is-shot .hd{position:absolute}
   // ヘッダー
   var hd=d.getElementById('hd');
   var onS=function(){hd.classList.toggle('is-solid',scrollY>40)};onS();addEventListener('scroll',onS,{passive:true});
+  // スマホのメニュー
+  var mb=d.getElementById('menuBtn');
+  function setMenu(open){hd.classList.toggle('is-open',open);mb.setAttribute('aria-expanded',open?'true':'false');mb.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');d.body.classList.toggle('menu-open',open)}
+  mb.addEventListener('click',function(){setMenu(!hd.classList.contains('is-open'))});
+  d.querySelectorAll('#gnav a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
   // FV は読み込み後すぐ
   requestAnimationFrame(function(){requestAnimationFrame(function(){d.getElementById('fv').classList.add('is-in')})});
   // スクロールで出す

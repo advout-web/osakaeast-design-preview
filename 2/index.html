@@ -55,6 +55,24 @@ h1,h2,h3{font-weight:800;line-height:1.45;font-feature-settings:"palt";letter-sp
 @media (max-width:1060px){.gnav{display:none}}
 @media (max-width:760px){.hd .wrap{height:64px}.hd .btn{display:none}.logo-mark{width:40px;height:40px;font-size:18px}}
 
+.gnav-cta,.menu-btn{display:none}
+@media (max-width:1180px){.gnav a{padding:.5em .6em;font-size:14px}}
+@media (max-width:1060px){
+  .gnav{display:none}
+  .menu-btn{display:grid;align-content:center;justify-items:center;gap:5px;width:48px;height:48px;border-radius:50%;border:0;background:var(--ai);cursor:pointer;flex:none;transition:transform .35s var(--pop)}
+  .menu-btn span{display:block;width:20px;height:2.5px;border-radius:2px;background:#fff;transition:transform .35s var(--pop),opacity .2s}
+  .menu-btn:active{transform:scale(.92)}
+  .hd.is-open .menu-btn span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  .hd.is-open .menu-btn span:nth-child(2){opacity:0}
+  .hd.is-open .menu-btn span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+  .hd.is-open .gnav{display:flex;flex-direction:column;gap:6px;position:fixed;left:0;right:0;top:74px;max-height:calc(100dvh - 74px);overflow:auto;background:var(--bg);padding:18px 20px 30px;border-bottom:4px solid var(--ki);box-shadow:0 20px 40px rgba(31,58,107,.15);animation:menuIn .4s var(--pop)}
+  .hd.is-open .gnav a{font-size:17px;padding:.85em 1.1em;background:#fff;border-radius:16px;box-shadow:0 3px 0 var(--line)}
+  .hd.is-open .gnav .gnav-cta{display:block;text-align:center;background:var(--ai);color:#fff;box-shadow:0 4px 0 #142a50;margin-top:8px}
+}
+@media (max-width:760px){.hd.is-open .gnav{top:64px;max-height:calc(100dvh - 64px)}}
+@keyframes menuIn{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+body.menu-open{overflow:hidden}
+
 /* 背景の飾り（自作） */
 .deco{position:absolute;pointer-events:none;z-index:0}
 .dot{border-radius:50%}
@@ -231,6 +249,19 @@ h1,h2,h3{font-weight:800;line-height:1.45;font-feature-settings:"palt";letter-sp
 .more{position:relative;z-index:1;margin-top:30px;text-align:center}
 
 /* FAQ */
+/* お知らせ */
+.news{background:#fff}
+.news-list{list-style:none;margin:0;padding:0;max-width:960px;position:relative;z-index:1}
+.news-list li{border-bottom:2px dotted var(--line)}
+.news-list a{display:grid;grid-template-columns:auto auto 1fr auto;gap:18px;align-items:center;padding:20px 6px;text-decoration:none;border-radius:16px;transition:background .25s,transform .35s var(--pop)}
+.news-list a:hover{background:var(--ai-l);transform:translateX(6px)}
+.news-list time{font-size:14px;font-weight:800;color:var(--mute);letter-spacing:.06em}
+.news-list .tag{font-size:12px;font-weight:800;border-radius:999px;padding:.25em .9em;color:#fff;text-align:center;min-width:4.5em}
+.news-list .t-shinsa{background:var(--ai)}.news-list .t-gyoji{background:#e0662f}.news-list .t-kyoshitsu{background:#2e9b5f}
+.news-list .ttl{font-weight:800;font-size:16.5px;line-height:1.6}
+.news-list .go{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ki);color:var(--ink);font-weight:800;transition:transform .35s var(--pop)}
+.news-list a:hover .go{transform:rotate(-12deg) scale(1.12)}
+@media (max-width:760px){.news-list a{grid-template-columns:auto 1fr auto;gap:6px 12px;padding:16px 4px}.news-list .tag{justify-self:start}.news-list .ttl{grid-column:1/3;font-size:15.5px}.news-list .go{grid-row:1/3;grid-column:3;width:30px;height:30px}}
 .faq{background:#fff}
 .faq-list{max-width:860px;margin-inline:auto;position:relative;z-index:1}
 .faq details{border-bottom:2px dotted var(--line)}
@@ -371,10 +402,12 @@ html.is-shot .reveal,html.is-shot .reveal-stagger>*,html.is-shot .js-split .ch{o
 <header class="hd">
   <div class="wrap">
     <a class="logo" href="#"><span class="logo-mark" aria-hidden="true">正</span><span><b>正道会館 大阪東道場</b><small>守口教室・今福教室</small></span></a>
-    <nav class="gnav" aria-label="メインメニュー">
-      <a href="#worry">はじめての方へ</a><a href="#classes">クラス・料金</a><a href="#where">稽古日と場所</a><a href="#blog">稽古日誌</a><a href="#faq">よくある質問</a>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <a href="#worry">はじめての方へ</a><a href="#classes">クラス・料金</a><a href="#where">稽古日と場所</a><a href="#blog">稽古日誌</a><a href="#news">お知らせ</a><a href="#faq">よくある質問</a>
+      <a class="gnav-cta" href="#entry">体験を申し込む（1回 1,000円）</a>
     </nav>
     <a class="btn btn-ai" href="#entry">体験を申し込む</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-controls="gnav" aria-expanded="false" aria-label="メニューを開く"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -560,10 +593,24 @@ html.is-shot .reveal,html.is-shot .reveal-stagger>*,html.is-shot .js-split .ch{o
   </div>
 </section>
 
+<!-- お知らせ -->
+<section class="sec news" id="news">
+  <div class="wrap">
+    <div class="sec-hd reveal"><span class="num">08</span><h2 class="js-split">お知らせ</h2><p>審査・行事・教室の変更などをお知らせします。</p></div>
+    <ul class="news-list reveal-stagger">
+      <li><a href="#"><time datetime="2026-06-08">2026.06.08</time><span class="tag t-shinsa">審査</span><span class="ttl">6月20日、守口教室で昇級審査を行います</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="#"><time datetime="2026-05-10">2026.05.10</time><span class="tag t-gyoji">行事</span><span class="ttl">6月に、外部の先生を招いて古式の型を学びます</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="#"><time datetime="2026-05-10">2026.05.10</time><span class="tag t-gyoji">行事</span><span class="ttl">8月に、道場ではじめての大会運営を行います</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="#"><time datetime="2026-04-12">2026.04.12</time><span class="tag t-kyoshitsu">教室</span><span class="ttl">守口教室は9月末まで、庭窪コミュニティセンターで稽古します</span><span class="go" aria-hidden="true">→</span></a></li>
+    </ul>
+    <p class="more reveal"><a class="btn btn-ghost" href="#">お知らせをすべて見る <span class="arw">→</span></a></p>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="sec faq" id="faq">
   <div class="wrap">
-    <div class="sec-hd center reveal"><span class="num">08</span><h2 class="js-split">よくある質問</h2></div>
+    <div class="sec-hd center reveal"><span class="num">09</span><h2 class="js-split">よくある質問</h2></div>
     <div class="faq-list reveal">
       <details><summary>運動が苦手でも大丈夫ですか？</summary><p>大丈夫です。体力やレベルに合わせて稽古します。基本の動きから、ていねいに教えます。</p></details>
       <details><summary>何歳から入れますか？</summary><p>ジュニアの部は小学生ほか、一般の部は中学生以上です。小さなお子さまは、体験のときにご相談ください。</p></details>
@@ -580,7 +627,7 @@ html.is-shot .reveal,html.is-shot .reveal-stagger>*,html.is-shot .js-split .ch{o
   <svg class="deco float-a" style="left:-60px;top:60px;width:200px;opacity:.12" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90" fill="#fff"/></svg>
   <svg class="deco twinkle" style="right:10%;top:80px;width:30px" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l4.5 13.5L38 20l-13.5 4.5L20 38l-4.5-13.5L2 20l13.5-4.5z" fill="#f2b33d"/></svg>
   <div class="wrap">
-    <div class="sec-hd reveal"><span class="num">09</span><h2 class="js-split">体験の申込み</h2><p>内容を確認して、道場からご連絡します。</p></div>
+    <div class="sec-hd reveal"><span class="num">10</span><h2 class="js-split">体験の申込み</h2><p>内容を確認して、道場からご連絡します。</p></div>
     <div class="form-wrap">
       <aside class="entry-side reveal">
         <img class="boy-mini" src="../img/il-boy.webp" width="640" height="640" alt="" loading="lazy" decoding="async">
@@ -619,7 +666,7 @@ html.is-shot .reveal,html.is-shot .reveal-stagger>*,html.is-shot .js-split .ch{o
 <!-- アクセス -->
 <section class="sec access" id="access">
   <div class="wrap">
-    <div class="sec-hd reveal"><span class="num">10</span><h2 class="js-split">アクセス</h2></div>
+    <div class="sec-hd reveal"><span class="num">11</span><h2 class="js-split">アクセス</h2></div>
     <div class="acc-grid reveal-stagger">
       <div class="acc"><div class="ph"><img src="../img/k-moriguchi.webp" width="800" height="600" alt="守口教室で正座する子どもたち" loading="lazy" decoding="async"></div>
         <div class="body"><h3>守口教室</h3><p>守口市西部コミュニティセンター 多目的ホール<br>大阪府守口市文園町8-8</p><a class="map" href="#">Google マップで見る →</a></div></div>
@@ -638,7 +685,7 @@ html.is-shot .reveal,html.is-shot .reveal-stagger>*,html.is-shot .js-split .ch{o
       <div class="sns"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="LINE">LINE</a></div>
     </div>
     <div>
-      <nav aria-label="フッターメニュー"><a href="#worry">はじめての方へ</a><a href="#classes">クラス・料金</a><a href="#where">稽古日と場所</a><a href="#blog">稽古日誌</a><a href="#faq">よくある質問</a><a href="#entry">体験の申込み</a><a href="#">プライバシーポリシー</a></nav>
+      <nav aria-label="フッターメニュー"><a href="#worry">はじめての方へ</a><a href="#classes">クラス・料金</a><a href="#where">稽古日と場所</a><a href="#blog">稽古日誌</a><a href="#news">お知らせ</a><a href="#faq">よくある質問</a><a href="#entry">体験の申込み</a><a href="#">プライバシーポリシー</a></nav>
       <p style="margin-top:14px">電話：080-0000-0000</p>
     </div>
     <p class="copy">© 正道会館 大阪東道場</p>
@@ -676,6 +723,12 @@ html.is-shot .reveal,html.is-shot .reveal-stagger>*,html.is-shot .js-split .ch{o
     var pio=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('paused',!e.isIntersecting)})},{rootMargin:'100px'});
     document.querySelectorAll('main>section,.ft-belt').forEach(function(s){pio.observe(s)});
   }
+  // スマホのメニュー
+  var hd=document.querySelector('.hd'),mb=document.getElementById('menuBtn');
+  function setMenu(open){hd.classList.toggle('is-open',open);mb.setAttribute('aria-expanded',open?'true':'false');mb.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');document.body.classList.toggle('menu-open',open)}
+  mb.addEventListener('click',function(){setMenu(!hd.classList.contains('is-open'))});
+  document.querySelectorAll('#gnav a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
   // Turnstile はフォームが近づいたら読み込む
   var box=document.getElementById('ts-box'),loaded=false;
   function loadTS(){if(loaded)return;loaded=true;var s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js';s.async=true;s.defer=true;document.head.appendChild(s)}
