@@ -328,12 +328,16 @@ ul,ol{padding:0;list-style:none}
 }
 
 /* ===== スマホ ===== */
-@media (max-width:1000px){
+@media (max-width:1180px){
   .gnav,.hd-cta{display:none}
   .menu-btn{display:grid;place-items:center;margin-left:auto;width:48px;height:48px;background:none;border:1px solid rgba(243,237,225,.5);color:inherit;cursor:pointer}
   .menu-btn span{display:block;width:20px;height:1px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
   .hd.is-open .gnav{display:flex;position:fixed;inset:84px 0 auto;flex-direction:column;gap:0;background:rgba(22,19,15,.97);padding:10px 24px 30px}
   .hd.is-open .gnav a{padding:16px 0;border-bottom:1px solid rgba(201,171,114,.25)}
+}
+@media (max-width:1000px){
+  .fv-art{width:min(42vw,420px);margin-left:0}
+  .fv h1{font-size:clamp(40px,5.4vw,56px)}
   .kancho .grid,.contact .grid{grid-template-columns:1fr;gap:70px}
   .kancho .ph{max-width:380px;margin-inline:auto}
   .scrolls{grid-template-columns:1fr;max-width:420px;margin-inline:auto;gap:80px}
