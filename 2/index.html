@@ -22,7 +22,7 @@
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--f);font-weight:500;color:var(--ink);background:var(--bg);line-height:1.85;letter-spacing:.04em;line-break:strict;overflow-wrap:anywhere;font-size:16.5px}
+body{overflow-x:hidden;font-family:var(--f);font-weight:500;color:var(--ink);background:var(--bg);line-height:1.85;letter-spacing:.04em;line-break:strict;overflow-wrap:anywhere;font-size:16.5px}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
@@ -309,7 +309,7 @@ form.trial .btn{width:100%;font-size:17px;padding:1.1em}
 /* 案の印 */
 .draft-flag{position:fixed;left:12px;bottom:12px;z-index:90;background:var(--ink);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;text-decoration:none;opacity:.88}
 .draft-flag:hover{opacity:1}
-@media (max-width:760px){.draft-flag{bottom:84px}}
+@media (max-width:760px){.draft-flag{left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom));border-radius:0;text-align:center;font-size:11px;padding:4px 8px;opacity:.94}body{padding-bottom:104px}}
 
 /* 出てくる動き */
 .reveal{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .8s var(--soft),transform .9s var(--pop)}
